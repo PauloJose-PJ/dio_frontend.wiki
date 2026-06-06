@@ -1,5 +1,3 @@
-# Front-End
-## HTML
 ### Modulo 1 - Fundamentos HTML
 
 - Linguagens de programações são executadas no cliente ou no servidor
