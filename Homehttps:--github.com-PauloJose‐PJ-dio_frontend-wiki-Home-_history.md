@@ -131,20 +131,19 @@ Antes do lançamento as tags eram DIVs e para organiza-las davamos o nome que er
 
 Com o lançamento da **HTML5** a leitura se tornou mais coerente e organizada, pois as tags em cada sistema de bloco construida ajudaram a dar **Performace** para ser encontrado nos mecanismos de buscas e possíveis facilidades entendidas na hora das manuntenções, deram espaço também para pessoas com deficiência visual.
 
-- `[<header>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/header)`
-- `[<nav>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/nav)`
-- `[<section>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/section)`
-- `[<main>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/main)`
-- `[<aside>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/aside)`
-- `[<article>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/article)`
-- `[<summary>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/summary)`
-- `[<details>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/details)`
-- `[<figure>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/figure)`
-- `[<figcaption>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/figcaption)`
-- `[<mark>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/mark)`
-- `[<time>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/time)`
-- `[<footer>] (https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/footer)`
-- etc.…
+- header https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/header
+- nav https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/nav
+- section https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/section
+- main https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/main
+- aside https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/aside
+- article https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/article
+- summary https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/summary
+- details https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/details
+- figure https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/figure
+- figcaption https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/figcaption
+- mark https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/mark
+- time https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/time
+- footer https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/footer
 
 
 ## Recursos Especiais
@@ -198,7 +197,7 @@ https://github.com/user-attachments/assets/0906e75f-909b-461e-aa37-2d87bfb8f5cf
 -----------------------------------------------------------------------------------------------------
 
 ### Projeto 2
-https://github.com/user-attachments/assets/0d7fe85e-40ea-4553-b5b7-651f7d01f4ab
+https://github.com/user-attachments/assets/e63f0539-8f78-4024-8fb2-a0f65e780c2d
 
 ## Modulo 2 Abreviações
 ### O ChatGPT
@@ -374,8 +373,10 @@ O Emmet é uma ferramenta poderosa para acelerar o desenvolvimento web. Ele perm
 ✅ `[]` (Atributos)
 ✅ `.` (Classe)
 ✅ `#` (ID)
+```
 
 ### Projeto 3
-https://github.com/user-attachments/assets/b84075e1-ae6a-4f2b-96f4-ca6c5b3fda82
+https://github.com/user-attachments/assets/f43ca72f-3a62-4059-83bc-d088d1744358
+
 Se precisar de mais exemplos ou explicações, é só perguntar! 🚀
 
