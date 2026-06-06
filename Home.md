@@ -197,6 +197,9 @@ https://github.com/user-attachments/assets/0906e75f-909b-461e-aa37-2d87bfb8f5cf
 
 -----------------------------------------------------------------------------------------------------
 
+### Projeto 2
+https://github.com/user-attachments/assets/0d7fe85e-40ea-4553-b5b7-651f7d01f4ab
+
 ## Modulo 2 Abreviações
 ### O ChatGPT
 HTML (HyperText Markup Language) tem diversas abreviações e siglas utilizadas dentro da linguagem e no contexto do desenvolvimento web. Aqui estão as principais:
@@ -372,4 +375,7 @@ O Emmet é uma ferramenta poderosa para acelerar o desenvolvimento web. Ele perm
 ✅ `.` (Classe)
 ✅ `#` (ID)
 
+### Projeto 3
+https://github.com/user-attachments/assets/b84075e1-ae6a-4f2b-96f4-ca6c5b3fda82
 Se precisar de mais exemplos ou explicações, é só perguntar! 🚀
+
