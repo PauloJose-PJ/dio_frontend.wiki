@@ -391,10 +391,10 @@ Os trabalhos e projetos no mercado de trabalho usam mais o REM do que o EM pois 
     - Outro exemplo abaixo usamos um container com os valores em porcentagens
         - **width: 50%** mantem as margens dentro do container indepentende do seu valor
         - **vw** ou **vh**: ignora as margins do container que estão inseridas
-<img width="727" height="136" alt="vw_ou_vh" src="https://github.com/user-attachments/assets/d08b2160-2bf7-49a4-81be-fe4b7bdabaee" />
-        - **width: 10vmin** ou **width: 10vmin**
-            - minimo e maximo não tem oque falar em relação a isso
-- **Unidade de Medida ex e ch**
+<img width="727" height="136" alt="vw_ou_vh" src="https://github.com/user-attachments/assets/d08b2160-2bf7-49a4-81be-fe4b7bdabaee" /><br>
+        - **width: 10vmin** ou **width: 10vmin**<br>
+           - minimo e maximo não tem oque falar em relação a isso<br>
+- **Unidade de Medida ex e ch**<br>
     - **EX** - usa a altura do caracteres minúscula do caracteres **> x <** da fonte que está usando:
 <img width="966" height="316" alt="ex" src="https://github.com/user-attachments/assets/2bb99899-18e6-43f2-ba3d-a24e9c598d98" />
 
@@ -410,26 +410,329 @@ Os trabalhos e projetos no mercado de trabalho usam mais o REM do que o EM pois 
 ## Posicionamentos e Exibição de Elementos com CSS
 O HTML já vem com um DISPLAY PADRÃO em todos os ELEMENTOS por isso usamos * reset se quisermos RESETAR qualquer tipo que atrapalhe nosso desenvolvimento. Os mais comuns são:
 ### Propriedades Display
-- **block -** Ocupa todo o espaço de WIDTH e empilhado um encima do outro, menos o elemento SPAN tendo que estilizar como BLOCK
-- **inline -** Ocupa apenas a largura necessaria em relação ao seu conteúdo na ficando na MESMA LINHA
-- **inline-block -** Pode definir a largura e altura de sua linha respeitando a quebra de linha ***flex-wrap: wrap*** . 1 figura
-    - Podendo fazer um menu facilmente com links - 2 figura e 3 figura
-<img width="834" height="501" alt="block" src="https://github.com/user-attachments/assets/69fa7ff7-2c21-46af-9273-fc9a716c3eb0" />
-<img width="336" height="168" alt="menu" src="https://github.com/user-attachments/assets/547c6543-4524-4cc2-8559-935973e73cdf" />
-<img width="938" height="165" alt="nav" src="https://github.com/user-attachments/assets/aa4a78f7-7c20-4ffe-a7c4-6adc550a85ca" />
-- **display: none VS visibility: hidden**
-- **display: none** Esconde o elemento para quando for fazer responsividade dê para manejar a estrutura organizando para uma melhor visualização entre os dispositivos.
-- **visibility: hidden** O elemento desaparece mais continua com sua estrutura ocupacional, porém somente em branco.
-<img width="1759" height="519" alt="none_vs_visibility" src="https://github.com/user-attachments/assets/0de1079a-236c-43b6-bc4c-c125710b848e" />
-- **Alinhamento de Elementos Inline**
-- **height: 30px;**
-- **vertical-align: middle**
-<img width="962" height="158" alt="alinhado" src="https://github.com/user-attachments/assets/f8282499-9e1f-431e-a266-8763db2ec633" />
-- **Flexbox VS Grid Layout**
-- **display: flex-box** uma forma de organização alinhando verticalmente ou horizontalmente
-<img width="548" height="334" alt="flexbox" src="https://github.com/user-attachments/assets/1a9e4161-f9a5-44c5-b543-89194f5cdafd" />
-- **display:** grid Trabalha em duas dimenções como grades onde podem ocupar diferentes tamanhos em um layoult.
-<img width="552" height="337" alt="grid_layout" src="https://github.com/user-attachments/assets/72d89f9e-a249-4bd5-bd06-7020343c1f27" />
+* **block -** Ocupa todo o espaço de WIDTH e empilhado um encima do outro, menos o elemento SPAN tendo que estilizar como BLOCK
+* **inline -** Ocupa apenas a largura necessaria em relação ao seu conteúdo na ficando na MESMA LINHA
+* **inline-block -** Pode definir a largura e altura de sua linha respeitando a quebra de linha ***flex-wrap: wrap*** . 1 figura
+    * Podendo fazer um menu facilmente com links - 2 figura e 3 figura <br>
+<img width="834" height="501" alt="block" src="https://github.com/user-attachments/assets/69fa7ff7-2c21-46af-9273-fc9a716c3eb0" /><br>
+<img width="336" height="168" alt="menu" src="https://github.com/user-attachments/assets/547c6543-4524-4cc2-8559-935973e73cdf" /><br>
+<img width="938" height="165" alt="nav" src="https://github.com/user-attachments/assets/aa4a78f7-7c20-4ffe-a7c4-6adc550a85ca" /><br>
+
+* **display: none VS visibility: hidden**<br>
+* **display: none** Esconde o elemento para quando for fazer responsividade dê para manejar a estrutura organizando para uma melhor visualização entre os dispositivos.<br>
+* **visibility: hidden.** O elemento desaparece mais continua com sua estrutura ocupacional, porém somente em branco.<br>
+<img width="1759" height="519" alt="none_vs_visibility" src="https://github.com/user-attachments/assets/0de1079a-236c-43b6-bc4c-c125710b848e" /><br>
+
+#### Alinhamento de Elementos Inline
+
+* height: 30px;
+* vertical-align: middle<br>
+<img width="962" height="158" alt="alinhado" src="https://github.com/user-attachments/assets/f8282499-9e1f-431e-a266-8763db2ec633" /><br>
+
+#### Flexbox VS Grid Layout
+
+* display: flex-box uma forma de organização alinhando verticalmente ou horizontalmente<br>
+<br><img width="548" height="334" alt="flexbox" src="https://github.com/user-attachments/assets/1a9e4161-f9a5-44c5-b543-89194f5cdafd" /><br>
+* display: grid Trabalha em duas dimenções como grades onde podem ocupar diferentes tamanhos em um layoult.<br>
+<img width="552" height="337" alt="grid_layout" src="https://github.com/user-attachments/assets/72d89f9e-a249-4bd5-bd06-7020343c1f27" /><br>
+
+### Posicionando os Elementos
+#### position: static
+O posicionamento Static é o simplesmente o ato de modificar no HTML, se eles estiverem na ordem 1, 2 ,3 você manipulando o HTML na ordem 1, 3, 2 os elementos apareceram na ordem que é colocado ou modificado no HTML ou seja 1, 3, 2. Por isso o nome Static.
+
+#### position: relative
+Usando a propriedade relativa e a direção top, right, bottom, left você vai alterar o posicionamento passando por cima de outros elementos sem respeitar o layoult.
+
+#### position: absolute
+Usando essa forma de propriedade ele não respeitara o posicionamento dos outros elementos porque estando no absolute os elementos nem saberão que existe esse elemento. Ou seja ele ficara com a configuração e tomara a posição do elemento entretanto o elemento que ele esta enbaixo não sumira. Para ele respeitar o elemento PAI devemos colocar o position: relative, que tem como relação o seu FILHO com propriedade absolute, assim suas movimentações fiucaram só no conteiner elemento PAI. Assim o exemplo abaixo de um texto em uma imagem.
+<img width="1155" height="591" alt="absolute" src="https://github.com/user-attachments/assets/b77c79eb-8547-43a2-9e09-a8912c7621f6" />
+
+#### position: fixed
+Usando o position: fixed no elemento ele muda as propriedades existente e se aloca com as posições top, rigth, left, bottom etc.. em conjunto ou separadamente. Por que FIXED do português FIXAR ficando fixo ao ROLAR o SCROLL, podendo haver alterações de fixação  dependente ao HEIGTH altura da página usando o JavaScript.
+
+#### position: sticky
+- Com essa posição o elemento fixa na parte superior indepedente de onde esteja ao rolar o scroll para baixo ou seja, por exemplo:
+    - Um elemento esta no ponto 50,50 ao rolar o scroll para baixo 50,150 ele ficará no topo não rolando com o scroll por isso “sticky” - “pegajoso” colado ao topo.
+
+#### z-index: ‘number’
+Com essa propriedade você mexe na profundidade de seus elementos podendo um ficar em cima do outro sem alterar seus dados. O valor padrão é “z-index: 0” em uma lista de containers com o valor padrão os elementos se juntaram como uma pilha de baralho, e ao inserir o valor “z-index: 1” em um dos elementos ele ficara no topo. No JavaScript esse elemento pode se tornar um botão e ao clicar em cima, como listas de pastas com conteúdo, ela automaticamente aparecerá no topo exibindo seu conteúdo. Lembrando não esquecer de usar o posicionamento left, rigth…<br>
+<img width="318" height="311" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_138" src="https://github.com/user-attachments/assets/1a1f6219-7ffe-4036-bc21-028c2a248b28" /><br>
+<img width="315" height="313" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_139" src="https://github.com/user-attachments/assets/9ef8aa14-005f-48c3-acca-4ab06ecd8491" /><br>
+<img width="541" height="858" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_140" src="https://github.com/user-attachments/assets/7f72141b-9cc9-4367-b787-08e143dc234d" /><br>
+
+## Trabalhando com Flex no CSS
+### Os Eixos do Flexbox
+#### Eixo principal (main axis) e Eixo transversal (cross axis)<br>
+<img width="1119" height="304" alt="image (16)" src="https://github.com/user-attachments/assets/5d35e81c-418c-4e97-8c8c-4b0ecfee71dc" /><br>
+<img width="1127" height="332" alt="image (17)" src="https://github.com/user-attachments/assets/a8826c89-6f7d-4032-892e-f0522644689d" /><br>
+<img width="1028" height="375" alt="image (18)" src="https://github.com/user-attachments/assets/644b48f1-2e03-4c4a-9772-2d14281ca71b" /><br>
+
+`/* Horizontalmente (em linha) and perpendicular (atravessa) */
+#container-01 { flex-direction: row;}
+/* Verticalmente (em coluna) and eixo principal */
+#container-02 {
+flex-direction: column;
+}`<br>
+
+### Definindo a Direção do Flexbox com a Propriedades Flex-Direction
+<img width="1744" height="536" alt="image (19)" src="https://github.com/user-attachments/assets/b610d3c5-1c9d-4775-a79d-9946c24e266e" />
+
+### Quebra de Linhas e Colunas com Flex-Wrap
+Quebra de linhas para os elementos dentro do container que terá seu limite estilizado com responsividade para quando a janela diminuir ocorrer a quebra de linha dos elementos.
+
+### Juntando a Propriedade Flex-Direction e Flex-Wrap
+#### Flex-Direction
+
+```/* container principal que esta os elementos 01 e 02 */
+#container-00 {
+	display: flex;
+	flex-wrap: wrap-reserve;
+}
+```
 
 
+```/* Itens ficam em direção em row mas respeitando o tamanho */
+#container-01 {
+	flex-direction: row;
+}
+/* Itens ficam em colunas mas no limite de altura 300px */
+#container-02 { flex-direction: column; height: 300px;
+}
+```
 
+#### Flex-Wrap
+```/* container principal sem flex-wrap que esta os elementos 001 e 002 */
+#container-000 { 
+  display: flex; 
+}
+   /* Itens ficam igual ao 01 acima, mas sem flex-direction */
+#container-001 {
+  flex-flow: row wrap; 
+}
+   /* Itens ficam igual ao 02 acima sem flex-direction, mas no limite de altura 300px */ 
+#container-002 { 
+  flex-direction: column;
+  flex-flow: column wrap-reverse; 
+}
+```
+
+#### Entendendo Os Conceitos do Flexbox
+
+##### Conceitos do flexbox (Flexible Box Module)
+Posiciona os elementos dentro de um container de maneira fácil e eficiente de organiza-los, mesmo se o elemento for dinâmico.
+
+``` .container-01 {
+	display: flex; /* Pula o container 1 para baixo de 2*/
+}
+.container-02 {
+	display: inline-flex; /* Continua o container 1 e 2 na mesma linha */
+}
+```
+<img width="1655" height="383" alt="image (20)" src="https://github.com/user-attachments/assets/3dd150d2-1c9b-4ecf-93ff-c3c3ef5a156c" /><br>
+
+##### Alinhando os Elementos no Eixo Principal com Justify-Content
+<img width="1586" height="643" alt="image (21)" src="https://github.com/user-attachments/assets/41d9fd71-5532-4abc-86bd-21a8630879bb" /><br>
+
+##### Alinhamento de Elementos no Eixo Transversal com Align-Items
+<img width="1698" height="635" alt="image (22)" src="https://github.com/user-attachments/assets/0ab61b9d-668a-4c7e-bea0-a65ec3aa1e39" />
+
+##### Alinhando as Linhas no Container com Align-Content
+Tem a capacidade de alinhar os itens dentro do container de uma só vez <br>
+<img width="1698" height="635" alt="image (22)" src="https://github.com/user-attachments/assets/f143d1fe-c978-4bf8-8efe-957ce0c9623a" /><br>
+
+##### Controlando os Espaços entre Itens com Gap
+
+```/* 
+A propriedade gap só é ativada no container pai quando o
+ display: flex for ativado antes 
+*/
+.container-principal {
+	background: #black;
+	margin: 20px;
+	width: 300px;
+	height: 250px;
+	padding: 10px;
+	display: flex;
+	flex-wrap: wrap;
+	/* gap: linha coluna */
+	gap: 30px 20px;
+}
+.item {
+	background: #green;
+}
+/* Itens em linhas */
+container-01 {
+	flex-direction: row;
+}
+/* Itens em colunas */
+container-02 {
+	flex-direction: column;
+}
+```
+ 
+##### Ordenando os Itens com a Propriedade Order
+
+```/*
+  Como veremos na lista do container PAI .ITEM devemos mencionar a quantidade de ORDER: 10.
+*/
+.item {
+	padding: 8px;
+	background: #yellow;
+	order: 10;
+	}
+	
+		/* Aqui ORDERNA o 'item-04' no lugar de 1 */
+	.item-04 {
+			order: 1;
+	}
+```
+
+<img width="545" height="233" alt="image (24)" src="https://github.com/user-attachments/assets/713a470a-40a9-440e-a517-66f6aaab8e10" />
+
+##### Propriedade Flex-Grow
+Apesar de pensar que a propriedade flex-grow formaria um espaçamento igual, mas somente quando houver a quantia de letras iguais abaixo na segunda imagem não ficaria assim.<br>
+<img width="546" height="68" alt="image (25)" src="https://github.com/user-attachments/assets/afe36574-1b2c-4b21-91be-11bce843a535" />
+<img width="550" height="69" alt="image (26)" src="https://github.com/user-attachments/assets/f6938eb7-ffc3-4b41-9199-e7eefbd2ffb3" />
+
+```.container {
+	background: #blueviolet;
+	padding: 10px;
+	margin-bottom: 20px;
+	height: 200px;	
+	/* flex container props */
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+}
+.item {
+	background: #yellow;
+	/*
+		Usando flex-grow para ficar um espaçamento bom o suficiente para leitura
+	*/
+	flex-grow: 1;
+}
+``` 
+
+<img width="550" height="69" alt="image (27)" src="https://github.com/user-attachments/assets/351c8e3b-e02d-422b-8011-4a43f194fd95" />
+<img width="553" height="67" alt="image (28)" src="https://github.com/user-attachments/assets/164eff7c-802e-418d-bc2a-dc0de8c74d6a" />
+
+```.item {
+	background: #yellow;
+	/*
+		Usando o numero maior que 1 ele daria um espaçamento DOBRADO em relação
+		 ao menor ou TRIPLO se colocar o NÚMERO 3 somente se houver espaço no 
+		 container PAI
+	*/
+	flex-grow: 2;
+}
+```
+
+<img width="554" height="70" alt="image (29)" src="https://github.com/user-attachments/assets/6fbba018-b440-4a02-88fb-1fbba34a096d" />
+<img width="554" height="67" alt="image (16)" src="https://github.com/user-attachments/assets/be492ce2-6be5-45d4-8f94-20b6edafdeaa" />
+<img width="184" height="362" alt="image (31)" src="https://github.com/user-attachments/assets/46ba512c-5225-4fd3-80b7-f40705f37bbe" />
+<img width="116" height="349" alt="image (32)" src="https://github.com/user-attachments/assets/28255662-496d-4ccd-a4ab-1631eb16ac04" />
+
+```/*
+	Espaçamento em colunas 
+*/
+.container {
+	flex-direction: column;
+}
+
+.item {
+	background: #yellow;
+	flex-grow: 2;
+}
+``` 
+
+##### Propriedade Flex-Shrik
+
+A propriedade **Flex-Shrink** pode fazer com que o elemento **FILHO** possa caber no elemento **PAI** diminuindo assim a janela tornando o site responsivo, pode atribuir valores de tamanho com suas definidas propriedades de cada uma.
+
+- **flex-shrik: 5**
+
+- **flex-shrik: 3**
+
+Se a propriedade tiver: 
+- **min-width: 30px**
+
+Ele respeitará essa medida mesmo se o elemento **PAI** for pequeno ultrapassando assim seu container.
+<img width="678" height="630" alt="image (33)" src="https://github.com/user-attachments/assets/eea02163-09b4-4ba8-8779-51347c3c88ae" />
+
+##### Propriedade Flex-Basis
+<img width="743" height="658" alt="image (34)" src="https://github.com/user-attachments/assets/274696f8-3730-4291-ba28-e6e3bcf6511e" />
+- AUTO - Valor padrão
+    
+Essa propriedade pode ter um valor absoluto ou relativo você atribui nela o valor inicial:
+- 50% - Metade do container
+- 500px - Valor com precisão
+
+flex-direction:
+- column;
+- row;
+
+###### **Flex-Basis: distribuição do espaço**
+
+Flex-Basis: 0; 
+
+- espaço não será considerado
+
+Flex-Basis: 1; 
+
+- espaço será distribuído
+
+###### **Com - Flex-direction: row**
+
+Ele respeitara somente no item o máximo e não a largura **width**
+
+- **max-width:** 100px;
+
+<img width="905" height="494" alt="image (35)" src="https://github.com/user-attachments/assets/513d0632-32e2-46f9-b29c-80a842ab89a7" />
+
+###### **Flex-basis no ITEM do elemento PAI**
+
+- **flex-basis: max-content** - respeita o tamanho da maior frase do item
+- **flex-basis: min-content** - respeita o tamanho da menor frase do item
+
+##### Shorthand Flex
+
+Com as propriedades
+
+- **text-align: center;**
+- **flex: 1;**
+
+Os itens mantém o mesmo tamanho dependendo do item 1
+
+<img width="1538" height="916" alt="image (36)" src="https://github.com/user-attachments/assets/162864d3-5406-44cd-af27-f8fb057b8780" />
+
+```.container {
+	background: #blueviolet;
+	padding: 10px;
+	margin-bottom: 20px;
+	width: 300px;
+	height: 200px;
+/* flex container props */
+	display: flex
+	flex-direction: row;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+#container-1 {
+	flex-direction: column;
+}
+
+.item {
+	background: #yellow;
+	text-align: center;
+	flex: 1;
+}
+
+.tem-02 {
+	align-self: flex-end;
+} 
+``` 
+
+<img width="495" height="717" alt="image (37)" src="https://github.com/user-attachments/assets/064a4539-0d65-401c-b8a8-d63a111b8cb8" />
+
+#### Dominando Grid Layouts no CSS
