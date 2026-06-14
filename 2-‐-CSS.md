@@ -408,3 +408,28 @@ Os trabalhos e projetos no mercado de trabalho usam mais o REM do que o EM pois 
 
 # Modulo 2 - Trabalhando com Layouts no CSS
 ## Posicionamentos e Exibição de Elementos com CSS
+O HTML já vem com um DISPLAY PADRÃO em todos os ELEMENTOS por isso usamos * reset se quisermos RESETAR qualquer tipo que atrapalhe nosso desenvolvimento. Os mais comuns são:
+### Propriedades Display
+- **block -** Ocupa todo o espaço de WIDTH e empilhado um encima do outro, menos o elemento SPAN tendo que estilizar como BLOCK
+- **inline -** Ocupa apenas a largura necessaria em relação ao seu conteúdo na ficando na MESMA LINHA
+- **inline-block -** Pode definir a largura e altura de sua linha respeitando a quebra de linha ***flex-wrap: wrap*** . 1 figura
+    - Podendo fazer um menu facilmente com links - 2 figura e 3 figura
+<img width="834" height="501" alt="block" src="https://github.com/user-attachments/assets/69fa7ff7-2c21-46af-9273-fc9a716c3eb0" />
+<img width="336" height="168" alt="menu" src="https://github.com/user-attachments/assets/547c6543-4524-4cc2-8559-935973e73cdf" />
+<img width="938" height="165" alt="nav" src="https://github.com/user-attachments/assets/aa4a78f7-7c20-4ffe-a7c4-6adc550a85ca" />
+- **display: none VS visibility: hidden**
+    - **display: none** Esconde o elemento para quando for fazer responsividade dê para manejar a estrutura organizando para uma melhor visualização entre os dispositivos.
+    - **visibility: hidden** O elemento desaparece mais continua com sua estrutura ocupacional, porém somente em branco.
+<img width="1759" height="519" alt="none_vs_visibility" src="https://github.com/user-attachments/assets/0de1079a-236c-43b6-bc4c-c125710b848e" />
+- **Alinhamento de Elementos Inline**
+    - **height: 30px;**
+    - **vertical-align: middle**
+<img width="962" height="158" alt="alinhado" src="https://github.com/user-attachments/assets/f8282499-9e1f-431e-a266-8763db2ec633" />
+- **Flexbox VS Grid Layout**
+    - **display: flex-box** uma forma de organização alinhando verticalmente ou horizontalmente
+<img width="548" height="334" alt="flexbox" src="https://github.com/user-attachments/assets/1a9e4161-f9a5-44c5-b543-89194f5cdafd" />
+    - **display:** grid Trabalha em duas dimenções como grades onde podem ocupar diferentes tamanhos em um layoult.
+<img width="552" height="337" alt="grid_layout" src="https://github.com/user-attachments/assets/72d89f9e-a249-4bd5-bd06-7020343c1f27" />
+
+
+
