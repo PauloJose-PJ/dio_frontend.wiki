@@ -570,7 +570,7 @@ container-02 {
 }
 ```
  
-##### Ordenando os Itens com a Propriedade Order
+#### Ordenando os Itens com a Propriedade Order
 
 ```/*
   Como veremos na lista do container PAI .ITEM devemos mencionar a quantidade de ORDER: 10.
@@ -589,7 +589,7 @@ container-02 {
 
 <img width="545" height="233" alt="image (24)" src="https://github.com/user-attachments/assets/713a470a-40a9-440e-a517-66f6aaab8e10" />
 
-##### Propriedade Flex-Grow
+#### Propriedade Flex-Grow
 Apesar de pensar que a propriedade flex-grow formaria um espaçamento igual, mas somente quando houver a quantia de letras iguais abaixo na segunda imagem não ficaria assim.<br>
 <img width="546" height="68" alt="image (25)" src="https://github.com/user-attachments/assets/afe36574-1b2c-4b21-91be-11bce843a535" />
 <img width="550" height="69" alt="image (26)" src="https://github.com/user-attachments/assets/f6938eb7-ffc3-4b41-9199-e7eefbd2ffb3" />
@@ -645,7 +645,7 @@ Apesar de pensar que a propriedade flex-grow formaria um espaçamento igual, mas
 }
 ``` 
 
-##### Propriedade Flex-Shrik
+#### Propriedade Flex-Shrik
 
 A propriedade **Flex-Shrink** pode fazer com que o elemento **FILHO** possa caber no elemento **PAI** diminuindo assim a janela tornando o site responsivo, pode atribuir valores de tamanho com suas definidas propriedades de cada uma.
 
@@ -659,7 +659,7 @@ Se a propriedade tiver:
 Ele respeitará essa medida mesmo se o elemento **PAI** for pequeno ultrapassando assim seu container.
 <img width="678" height="630" alt="image (33)" src="https://github.com/user-attachments/assets/eea02163-09b4-4ba8-8779-51347c3c88ae" />
 
-##### Propriedade Flex-Basis
+#### Propriedade Flex-Basis
 <img width="743" height="658" alt="image (34)" src="https://github.com/user-attachments/assets/274696f8-3730-4291-ba28-e6e3bcf6511e" />
 - AUTO - Valor padrão
     
@@ -671,7 +671,7 @@ flex-direction:
 - column;
 - row;
 
-###### **Flex-Basis: distribuição do espaço**
+#### **Flex-Basis: distribuição do espaço**
 
 Flex-Basis: 0; 
 
@@ -681,7 +681,7 @@ Flex-Basis: 1;
 
 - espaço será distribuído
 
-###### **Com - Flex-direction: row**
+##### **Com - Flex-direction: row**
 
 Ele respeitara somente no item o máximo e não a largura **width**
 
@@ -689,12 +689,12 @@ Ele respeitara somente no item o máximo e não a largura **width**
 
 <img width="905" height="494" alt="image (35)" src="https://github.com/user-attachments/assets/513d0632-32e2-46f9-b29c-80a842ab89a7" />
 
-###### **Flex-basis no ITEM do elemento PAI**
+#### **Flex-basis no ITEM do elemento PAI**
 
 - **flex-basis: max-content** - respeita o tamanho da maior frase do item
 - **flex-basis: min-content** - respeita o tamanho da menor frase do item
 
-##### Shorthand Flex
+#### Shorthand Flex
 
 Com as propriedades
 
@@ -735,4 +735,104 @@ Os itens mantém o mesmo tamanho dependendo do item 1
 
 <img width="495" height="717" alt="image (37)" src="https://github.com/user-attachments/assets/064a4539-0d65-401c-b8a8-d63a111b8cb8" />
 
-#### Dominando Grid Layouts no CSS
+### Dominando Grid Layouts no CSS
+
+#### Entendendo os conceitos do Grid Layout
+
+CSS Grid é um recurso que permite construir layouts baseados em grades bidimensionais, em duas dimensões (linha e coluna), dividindo a página em regiões e definindo onde cada elemento deve ficar. <br>
+<img width="577" height="585" alt="image (17)" src="https://github.com/user-attachments/assets/9fb36e34-bba5-48a7-b3f8-585758342c0a" />
+
+#### Nomenclaturas do Grid
+
+<img width="672" height="366" alt="image (16)" src="https://github.com/user-attachments/assets/80a3bbad-736c-4882-b0cb-39c6fb407b35" /> <br> 
+
+Pode-se usar o elemento display-flex no elemento-pai e no elemento a dentro o grid item, portanto misturando os dois o display-flex, linhas, podendo mudar o grid-item a  esquerda, centro ou direita. <br>
+<img width="945" height="726" alt="image (18)" src="https://github.com/user-attachments/assets/f6a94666-ace1-4824-ba06-a929ee3046f0" />
+
+Abaixo dois exemplos que funciona o grid. Diferente do flex que é só em linha, no grid é linha e coluna.
+Column Gap e Row Gap. Cada quadrado é chamdo de **grid cell (célula)** <br>
+<img width="853" height="818" alt="image (19)" src="https://github.com/user-attachments/assets/558aa71c-a45a-41e8-8b0c-399a86dfefff" />
+
+#### Adicionando colunas e linhas ao Grid
+
+``` /* No container */
+display: grid;
+grid-template-columns: 200px 300px 100px;
+/* Os itens são coloridos, não vou menciona-los */
+````
+
+<img width="959" height="110" alt="image (20)" src="https://github.com/user-attachments/assets/fd08a9c1-7f9d-4230-936c-4f10c2168227" />
+
+``` /* No container */
+display: grid;
+grid-template-columns: 2fr 1fr 1fr 1fr;
+grid-template-rows: 300px 200px
+/* Os itens são coloridos,
+ não vou menciona-los */
+```
+<img width="971" height="795" alt="image (21)" src="https://github.com/user-attachments/assets/2d2c0b2b-0072-458e-aa12-5ef6444c2db1" />
+
+``` /* No container */
+display: grid;
+grid-template-columns: repeat(3, 1fr 2fr);
+grid-template-rows: repeat(2, 1fr);
+/* Os itens são coloridos, 
+não vou menciona-los */
+``` 
+<img width="957" height="777" alt="image (22)" src="https://github.com/user-attachments/assets/2000c20f-ceaf-421f-901b-e9bba2f0586a" />
+
+#### Função repeat: outros valores
+
+<img width="1352" height="792" alt="image (23)" src="https://github.com/user-attachments/assets/18aabd46-1a40-4c40-ac73-33400f272fcd" />
+
+#### Grid implícito e explícito
+
+No grid automatico ele preenche em seu container os elementos dentro de acordo com o que sobra do tamanho do container
+<img width="391" height="235" alt="image (24)" src="https://github.com/user-attachments/assets/ce9d8ba5-c13b-4494-bbd4-347b4453ff4f" />
+<img width="612" height="541" alt="image (25)" src="https://github.com/user-attachments/assets/b0265605-53f2-4cf6-ad6e-4e102f660504" />
+Quando define-se as colunas e linhas através das propriedades das propriedades grid-template-columns e grid-template-rows, estamos criando um grid explícito.
+Mas, se os itens não couberem, o grid colocará um item fora desse grid que definimos, criando o que chamamos de grid implícito.
+<img width="1384" height="751" alt="image (26)" src="https://github.com/user-attachments/assets/e91fc824-f551-45ba-aeb7-1d5f2a6b20a5" />
+
+#### Definindo o tamanho mínimo e máximo das faixas
+
+Auto é a definição que não atrapalha no seu desenvolvimento caso tenha muitos elementos para estilizar, mas se querer uma altura com scroll definido terá que além disso procurar outra forma para esconder o conteudo e definir seu scroll, ou definir como minmax !
+
+<img width="1154" height="224" alt="image (27)" src="https://github.com/user-attachments/assets/c1c7df48-00df-4a00-8333-019ec7a29bc3" />
+
+<img width="1169" height="329" alt="image (29)" src="https://github.com/user-attachments/assets/cdceb757-a0d4-4e6a-90fd-9182e00fba29" />
+
+<img width="1199" height="478" alt="image (30)" src="https://github.com/user-attachments/assets/8daca814-5428-4247-8276-3f42b60e056b" />
+
+``` **.container** {
+**display:** **grid;**
+**grid-template-columns: minmax(50px, 100px) minmax(200px, 300px)**
+}
+``` 
+
+#### Alocando os itens do Grid nas posições específicas
+
+<img width="1857" height="595" alt="image (31)" src="https://github.com/user-attachments/assets/dd979cf7-acb5-49ba-a9c1-08c23060087a" />
+
+<img width="1162" height="453" alt="image (32)" src="https://github.com/user-attachments/assets/9e962d81-8160-4e6a-8468-075838ec8ebb" />
+
+Manipulação de alocação de linhas e colunas, abaixo vemos que o centro ocupa 5 colunas e as laterais 2 e o conteúdo é alocado aonde deseja!
+
+<img width="1243" height="696" alt="image (33)" src="https://github.com/user-attachments/assets/dd9b6cc6-6fe8-4e2a-8a6f-5ae6059b92f6" />
+
+<img width="1756" height="672" alt="image (34)" src="https://github.com/user-attachments/assets/1b1ad442-4c04-41e7-85fc-ec3b7adb6467" />
+
+#### Areas do Grid
+
+##### Shorthand de outras propriedades
+
+Através da propriedade grid-area, nós conseguimos definir os valores das propriedades grid-row-start, grid-row-end, grid-column-start e grid-column-end de uma só vez.
+<img width="1548" height="728" alt="image (35)" src="https://github.com/user-attachments/assets/1ce67737-e919-412e-ae71-ed649455299b" />
+
+<img width="1838" height="829" alt="image (36)" src="https://github.com/user-attachments/assets/d7d92afd-fa8d-487f-b7f6-c2f606fd8c24" />
+
+<img width="1752" height="949" alt="image (37)" src="https://github.com/user-attachments/assets/a6491ab9-daaa-496f-a8f8-6b2e7e0afd5a" />
+
+<img width="1735" height="909" alt="image (38)" src="https://github.com/user-attachments/assets/a7698f55-f448-4fe5-a04c-ed95f8117e50" />
+
+#### Shorthand grid-template
