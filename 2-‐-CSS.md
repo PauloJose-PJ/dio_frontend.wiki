@@ -836,3 +836,62 @@ Através da propriedade grid-area, nós conseguimos definir os valores das propr
 <img width="1735" height="909" alt="image (38)" src="https://github.com/user-attachments/assets/a7698f55-f448-4fe5-a04c-ed95f8117e50" />
 
 #### Shorthand grid-template
+<img width="1232" height="718" alt="image (16)" src="https://github.com/user-attachments/assets/7aa1ceef-d539-45fd-8df3-913be79d3c1e" />
+<img width="1177" height="686" alt="image (17)" src="https://github.com/user-attachments/assets/4f1385fe-17de-465f-9595-07088724f9a4" />
+<img width="1239" height="717" alt="image (18)" src="https://github.com/user-attachments/assets/14e36fc5-45cc-49c1-a37f-d0adf04df587" />
+<img width="1239" height="717" alt="image (19)" src="https://github.com/user-attachments/assets/0d7ad00d-cc68-408d-aefb-6ae8a9b26144" />
+<img width="1207" height="704" alt="image (20)" src="https://github.com/user-attachments/assets/b33df4ce-76f1-42c8-a750-c0dcef326235" />
+<img width="1098" height="780" alt="image (21)" src="https://github.com/user-attachments/assets/fcc94065-63e3-44c9-a4e6-21da7393e8d0" />
+<img width="1425" height="536" alt="image (22)" src="https://github.com/user-attachments/assets/e53c4eff-d687-4215-ad99-7f5fa8a0575b" />
+```body {
+display: grid;
+grid-template:
+	"header header header header" 200px
+	"main main . sidebar" 200px
+	"footer footer footer footer" 200px;
+}
+```
+<img width="1775" height="986" alt="image (23)" src="https://github.com/user-attachments/assets/e3bfa3e8-6006-4ce2-8219-03ae87fbacc1" />
+
+#### RESUMO do Alinhamento itens com justify-items e align-items
+
+<img width="1763" height="884" alt="image (24)" src="https://github.com/user-attachments/assets/c7fe1683-9494-444d-8528-0b774d510f37" />
+<img width="1799" height="883" alt="image (25)" src="https://github.com/user-attachments/assets/7f76c314-7229-47cf-b67a-21f918fb99a5" />
+
+#### Alinhando os itens da linha e coluna com place-items
+
+##### place-items
+
+É uma forma de alinhar resumidamente  justify-items e align-items usando START, END CENTER, STRETCH <br>
+<img width="1782" height="994" alt="image (26)" src="https://github.com/user-attachments/assets/255bab3c-9b73-4c9f-ac5e-28029b93e19b" />
+
+#### Alinhando o conteúdo do Grid com justify-content e align-content
+Alinha conteúdos e não itens de um container
+
+##### justify-content alinha colunas
+
+<img width="1055" height="609" alt="image (27)" src="https://github.com/user-attachments/assets/01ce49a7-7081-404c-b40e-0b8cbbd09537" />
+
+##### aling-content alinha rows
+
+<img width="1126" height="622" alt="image (28)" src="https://github.com/user-attachments/assets/e8c85906-5a2f-4202-89e9-13373c90503f" />
+
+##### RESUMO do alinhamento do conteúdo do Grid horizontalmente e verticalmente com place-content
+
+``` place-items: center;
+place-content: space-evenly space-between
+``` 
+<img width="1864" height="819" alt="image (29)" src="https://github.com/user-attachments/assets/5e52ada4-6105-4a73-a98f-eabb7c458bac" />
+
+##### Alinhando itens específicos com justify-self e align-self
+<img width="1071" height="633" alt="image (30)" src="https://github.com/user-attachments/assets/44f9be23-a7a7-412f-b067-3b7718938203" />
+<img width="1102" height="623" alt="image (31)" src="https://github.com/user-attachments/assets/31e2c34e-b2fb-474b-92e3-e945d926b33f" />
+
+##### RESUMO do alinhamento dos itens específicos horizontalmente e vertificalmente com place-self
+<img width="1175" height="594" alt="image (32)" src="https://github.com/user-attachments/assets/32d5f2e1-1586-424c-85be-1b00354f6479" />
+
+#### RESUMO Dominando GRID LAYOUTS no CSS
+<img width="2000" height="3000" alt="bef13964-6ed2-4941-89ce-188b77e4f4f0" src="https://github.com/user-attachments/assets/6dbea13b-e94f-488f-8250-24dc67c2f253" />
+
+[text](url)[text](url)
+[text](url)[text](url)
