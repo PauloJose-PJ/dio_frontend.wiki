@@ -893,5 +893,7 @@ place-content: space-evenly space-between
 #### RESUMO Dominando GRID LAYOUTS no CSS
 <img width="2000" height="3000" alt="bef13964-6ed2-4941-89ce-188b77e4f4f0" src="https://github.com/user-attachments/assets/6dbea13b-e94f-488f-8250-24dc67c2f253" />
 
-[text](url)[text](url)
-[text](url)[text](url)
+[(https://cssgridgarden.com/)](https://cssgridgarden.com/)
+[https://www.w3schools.com/css/css_grid.asp](https://www.w3schools.com/css/css_grid.asp)
+[https://css-tricks.com/complete-guide-css-grid-layout/](https://css-tricks.com/complete-guide-css-grid-layout/)
+[https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout)
