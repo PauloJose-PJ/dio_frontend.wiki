@@ -354,7 +354,7 @@ Unidades de Medidas Absolutas não mudam seus valores de dispositivo para dispos
     - **<time>** - Tempo (s; ms)
     - **<resolution>** - Resolução para dispositivos (dpi; dpcm; dppx)]
 - 
-<img width="1678" height="534" alt="unidades" src="https://github.com/user-attachments/assets/53f38344-c23a-4f3e-9299-885418d03f81" />
+<img width="878" height="334" alt="unidades" src="https://github.com/user-attachments/assets/53f38344-c23a-4f3e-9299-885418d03f81" /><br>
 Pixel é um quadrado (red, green, blue) de resolução, quanto mais nítido a imagem maior a resolução, pois terá mais quadrado dentro do pixel tornando a imagem nítida.
 
 ### Unidades de Medidas Relativas
@@ -364,7 +364,7 @@ Unidades de Medidas Relativas mudam seus valores, pois são calculadas com base 
     - Faz referência utilizando com base no elemento pai
 - **Unidade de Medida em**
     - Pega o tamanho do elemento pai em PX e converte para EM, nessa conversão ele multiplica o PX do elemento pai pois cada EM equivale ao dobro do elemento pai PX. E não para por ai, se o elemento tiver uma **“font-size: 2em”** ele duplicara o valor da fonte e a largura WIDTH como abaixo será duplicada. Dessa forma toda FONT tera o dobro de espaço.
-<img width="558" height="428" alt="unidade de medida" src="https://github.com/user-attachments/assets/a4b15354-978b-4a20-aae3-8c31af39a550" />
+<img width="458" height="328" alt="unidade de medida" src="https://github.com/user-attachments/assets/a4b15354-978b-4a20-aae3-8c31af39a550" />
 
         
 - **Unidade de Medida rem**
@@ -373,17 +373,17 @@ Unidades de Medidas Relativas mudam seus valores, pois são calculadas com base 
     - HTML RAIZ Amarelo é = 8px + 8px = 16px = 2rem
         - Rosa 16px * 2 = 32px = 2em
             - Azul 32px * 200% = 64px
-<img width="1126" height="414" alt="font_size" src="https://github.com/user-attachments/assets/b3cf100e-7b4d-4dc5-b3f6-4b7558c1795b" />
+<img width="500" height="200" alt="font_size" src="https://github.com/user-attachments/assets/b3cf100e-7b4d-4dc5-b3f6-4b7558c1795b" />
     
     - HTML RAIZ Amarelo é = 16px + 16px = 32px = 2rem
         - Rosa 32px * 2 = 64px = 2em
             - Azul 200% = 64px
         - Rosa 32px * 2 = 64px = 2rem
-<img width="840" height="277" alt="font_size_rem" src="https://github.com/user-attachments/assets/be065ba3-caf1-4c27-b63c-730bab756b12" />
-<img width="1819" height="850" alt="vantagens" src="https://github.com/user-attachments/assets/9a8e813e-2344-4259-9199-ac8e638ae905" />
+<img width="500" height="180" alt="font_size_rem" src="https://github.com/user-attachments/assets/be065ba3-caf1-4c27-b63c-730bab756b12" />
+<img width="1200" height="800" alt="vantagens" src="https://github.com/user-attachments/assets/9a8e813e-2344-4259-9199-ac8e638ae905" />
 
 Os trabalhos e projetos no mercado de trabalho usam mais o REM do que o EM pois temos mais controle nos resultados que nosso projeto vai ter na hora de aplicar os nossos valores.
-<img width="1805" height="706" alt="uso_rem" src="https://github.com/user-attachments/assets/fc169737-3c87-4f35-8bfa-7302cf8ae144" />
+<img width="1200" height="600" alt="uso_rem" src="https://github.com/user-attachments/assets/fc169737-3c87-4f35-8bfa-7302cf8ae144" />
 
 - **Viewports -**  é a unidade da área visível de uma página web variando de dispositivos a dispositivo, por exemplo em uma tela de celular de 365 a 812:
     - **width: 10vw** em uma área de **365px** de largura então teremos **36,5px**
@@ -458,14 +458,14 @@ Usando o position: fixed no elemento ele muda as propriedades existente e se alo
 Com essa propriedade você mexe na profundidade de seus elementos podendo um ficar em cima do outro sem alterar seus dados. O valor padrão é “z-index: 0” em uma lista de containers com o valor padrão os elementos se juntaram como uma pilha de baralho, e ao inserir o valor “z-index: 1” em um dos elementos ele ficara no topo. No JavaScript esse elemento pode se tornar um botão e ao clicar em cima, como listas de pastas com conteúdo, ela automaticamente aparecerá no topo exibindo seu conteúdo. Lembrando não esquecer de usar o posicionamento left, rigth…<br>
 <img width="318" height="311" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_138" src="https://github.com/user-attachments/assets/1a1f6219-7ffe-4036-bc21-028c2a248b28" /><br>
 <img width="315" height="313" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_139" src="https://github.com/user-attachments/assets/9ef8aa14-005f-48c3-acca-4ab06ecd8491" /><br>
-<img width="541" height="858" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_140" src="https://github.com/user-attachments/assets/7f72141b-9cc9-4367-b787-08e143dc234d" /><br>
+<img width="341" height="558" alt="Export-a8aa6cdb-94cd-48e4-a75a-a44b1d07dcafUntitled_140" src="https://github.com/user-attachments/assets/7f72141b-9cc9-4367-b787-08e143dc234d" /><br>
 
 ## Trabalhando com Flex no CSS
 ### Os Eixos do Flexbox
 #### Eixo principal (main axis) e Eixo transversal (cross axis)<br>
-<img width="1119" height="304" alt="image (16)" src="https://github.com/user-attachments/assets/5d35e81c-418c-4e97-8c8c-4b0ecfee71dc" /><br>
-<img width="1127" height="332" alt="image (17)" src="https://github.com/user-attachments/assets/a8826c89-6f7d-4032-892e-f0522644689d" /><br>
-<img width="1028" height="375" alt="image (18)" src="https://github.com/user-attachments/assets/644b48f1-2e03-4c4a-9772-2d14281ca71b" /><br>
+<img width="800" height="250" alt="image (16)" src="https://github.com/user-attachments/assets/5d35e81c-418c-4e97-8c8c-4b0ecfee71dc" /><br>
+<img width="800" height="250" alt="image (17)" src="https://github.com/user-attachments/assets/a8826c89-6f7d-4032-892e-f0522644689d" /><br>
+<img width="800" height="250" alt="image (18)" src="https://github.com/user-attachments/assets/644b48f1-2e03-4c4a-9772-2d14281ca71b" /><br>
 
 `/* Horizontalmente (em linha) and perpendicular (atravessa) */
 #container-01 { flex-direction: row;}
@@ -657,10 +657,10 @@ Se a propriedade tiver:
 - **min-width: 30px**
 
 Ele respeitará essa medida mesmo se o elemento **PAI** for pequeno ultrapassando assim seu container.
-<img width="678" height="630" alt="image (33)" src="https://github.com/user-attachments/assets/eea02163-09b4-4ba8-8779-51347c3c88ae" />
+<img width="500" height="500" alt="image (33)" src="https://github.com/user-attachments/assets/eea02163-09b4-4ba8-8779-51347c3c88ae" />
 
 #### Propriedade Flex-Basis
-<img width="743" height="658" alt="image (34)" src="https://github.com/user-attachments/assets/274696f8-3730-4291-ba28-e6e3bcf6511e" />
+<img width="500" height="500" alt="image (34)" src="https://github.com/user-attachments/assets/274696f8-3730-4291-ba28-e6e3bcf6511e" /><br>
 - AUTO - Valor padrão
     
 Essa propriedade pode ter um valor absoluto ou relativo você atribui nela o valor inicial:
@@ -747,11 +747,11 @@ CSS Grid é um recurso que permite construir layouts baseados em grades bidimens
 <img width="672" height="366" alt="image (16)" src="https://github.com/user-attachments/assets/80a3bbad-736c-4882-b0cb-39c6fb407b35" /> <br> 
 
 Pode-se usar o elemento display-flex no elemento-pai e no elemento a dentro o grid item, portanto misturando os dois o display-flex, linhas, podendo mudar o grid-item a  esquerda, centro ou direita. <br>
-<img width="945" height="726" alt="image (18)" src="https://github.com/user-attachments/assets/f6a94666-ace1-4824-ba06-a929ee3046f0" />
+<img width="600" height="400" alt="image (18)" src="https://github.com/user-attachments/assets/f6a94666-ace1-4824-ba06-a929ee3046f0" />
 
 Abaixo dois exemplos que funciona o grid. Diferente do flex que é só em linha, no grid é linha e coluna.
 Column Gap e Row Gap. Cada quadrado é chamdo de **grid cell (célula)** <br>
-<img width="853" height="818" alt="image (19)" src="https://github.com/user-attachments/assets/558aa71c-a45a-41e8-8b0c-399a86dfefff" />
+<img width="600" height="400" alt="image (19)" src="https://github.com/user-attachments/assets/558aa71c-a45a-41e8-8b0c-399a86dfefff" />
 
 #### Adicionando colunas e linhas ao Grid
 
@@ -770,7 +770,7 @@ grid-template-rows: 300px 200px
 /* Os itens são coloridos,
  não vou menciona-los */
 ```
-<img width="971" height="795" alt="image (21)" src="https://github.com/user-attachments/assets/2d2c0b2b-0072-458e-aa12-5ef6444c2db1" />
+<img width="800" height="600" alt="image (21)" src="https://github.com/user-attachments/assets/2d2c0b2b-0072-458e-aa12-5ef6444c2db1" />
 
 ``` /* No container */
 display: grid;
@@ -779,11 +779,11 @@ grid-template-rows: repeat(2, 1fr);
 /* Os itens são coloridos, 
 não vou menciona-los */
 ``` 
-<img width="957" height="777" alt="image (22)" src="https://github.com/user-attachments/assets/2000c20f-ceaf-421f-901b-e9bba2f0586a" />
+<img width="800" height="600" alt="image (22)" src="https://github.com/user-attachments/assets/2000c20f-ceaf-421f-901b-e9bba2f0586a" />
 
 #### Função repeat: outros valores
 
-<img width="1352" height="792" alt="image (23)" src="https://github.com/user-attachments/assets/18aabd46-1a40-4c40-ac73-33400f272fcd" />
+<img width="800" height="600" alt="image (23)" src="https://github.com/user-attachments/assets/18aabd46-1a40-4c40-ac73-33400f272fcd" />
 
 #### Grid implícito e explícito
 
@@ -798,11 +798,11 @@ Mas, se os itens não couberem, o grid colocará um item fora desse grid que def
 
 Auto é a definição que não atrapalha no seu desenvolvimento caso tenha muitos elementos para estilizar, mas se querer uma altura com scroll definido terá que além disso procurar outra forma para esconder o conteudo e definir seu scroll, ou definir como minmax !
 
-<img width="1154" height="224" alt="image (27)" src="https://github.com/user-attachments/assets/c1c7df48-00df-4a00-8333-019ec7a29bc3" />
+<img width="1000" height="180" alt="image (27)" src="https://github.com/user-attachments/assets/c1c7df48-00df-4a00-8333-019ec7a29bc3" />
 
-<img width="1169" height="329" alt="image (29)" src="https://github.com/user-attachments/assets/cdceb757-a0d4-4e6a-90fd-9182e00fba29" />
+<img width="1000" height="300" alt="image (29)" src="https://github.com/user-attachments/assets/cdceb757-a0d4-4e6a-90fd-9182e00fba29" />
 
-<img width="1199" height="478" alt="image (30)" src="https://github.com/user-attachments/assets/8daca814-5428-4247-8276-3f42b60e056b" />
+<img width="1000" height="400" alt="image (30)" src="https://github.com/user-attachments/assets/8daca814-5428-4247-8276-3f42b60e056b" />
 
 ``` **.container** {
 **display:** **grid;**
@@ -812,37 +812,37 @@ Auto é a definição que não atrapalha no seu desenvolvimento caso tenha muito
 
 #### Alocando os itens do Grid nas posições específicas
 
-<img width="1857" height="595" alt="image (31)" src="https://github.com/user-attachments/assets/dd979cf7-acb5-49ba-a9c1-08c23060087a" />
+<img width="1000" height="400" alt="image (31)" src="https://github.com/user-attachments/assets/dd979cf7-acb5-49ba-a9c1-08c23060087a" />
 
-<img width="1162" height="453" alt="image (32)" src="https://github.com/user-attachments/assets/9e962d81-8160-4e6a-8468-075838ec8ebb" />
+<img width="1000" height="350" alt="image (32)" src="https://github.com/user-attachments/assets/9e962d81-8160-4e6a-8468-075838ec8ebb" />
 
 Manipulação de alocação de linhas e colunas, abaixo vemos que o centro ocupa 5 colunas e as laterais 2 e o conteúdo é alocado aonde deseja!
 
-<img width="1243" height="696" alt="image (33)" src="https://github.com/user-attachments/assets/dd9b6cc6-6fe8-4e2a-8a6f-5ae6059b92f6" />
+<img width="1000" height="450" alt="image (33)" src="https://github.com/user-attachments/assets/dd9b6cc6-6fe8-4e2a-8a6f-5ae6059b92f6" />
 
-<img width="1756" height="672" alt="image (34)" src="https://github.com/user-attachments/assets/1b1ad442-4c04-41e7-85fc-ec3b7adb6467" />
+<img width="1000" height="450" alt="image (34)" src="https://github.com/user-attachments/assets/1b1ad442-4c04-41e7-85fc-ec3b7adb6467" />
 
 #### Areas do Grid
 
 ##### Shorthand de outras propriedades
 
 Através da propriedade grid-area, nós conseguimos definir os valores das propriedades grid-row-start, grid-row-end, grid-column-start e grid-column-end de uma só vez.
-<img width="1548" height="728" alt="image (35)" src="https://github.com/user-attachments/assets/1ce67737-e919-412e-ae71-ed649455299b" />
+<img width="1000" height="500" alt="image (35)" src="https://github.com/user-attachments/assets/1ce67737-e919-412e-ae71-ed649455299b" />
 
-<img width="1838" height="829" alt="image (36)" src="https://github.com/user-attachments/assets/d7d92afd-fa8d-487f-b7f6-c2f606fd8c24" />
+<img width="1000" height="600" alt="image (36)" src="https://github.com/user-attachments/assets/d7d92afd-fa8d-487f-b7f6-c2f606fd8c24" />
 
-<img width="1752" height="949" alt="image (37)" src="https://github.com/user-attachments/assets/a6491ab9-daaa-496f-a8f8-6b2e7e0afd5a" />
+<img width="1000" height="700" alt="image (37)" src="https://github.com/user-attachments/assets/a6491ab9-daaa-496f-a8f8-6b2e7e0afd5a" />
 
-<img width="1735" height="909" alt="image (38)" src="https://github.com/user-attachments/assets/a7698f55-f448-4fe5-a04c-ed95f8117e50" />
+<img width="1000" height="700" alt="image (38)" src="https://github.com/user-attachments/assets/a7698f55-f448-4fe5-a04c-ed95f8117e50" />
 
 #### Shorthand grid-template
-<img width="1232" height="718" alt="image (16)" src="https://github.com/user-attachments/assets/7aa1ceef-d539-45fd-8df3-913be79d3c1e" />
-<img width="1177" height="686" alt="image (17)" src="https://github.com/user-attachments/assets/4f1385fe-17de-465f-9595-07088724f9a4" />
-<img width="1239" height="717" alt="image (18)" src="https://github.com/user-attachments/assets/14e36fc5-45cc-49c1-a37f-d0adf04df587" />
-<img width="1239" height="717" alt="image (19)" src="https://github.com/user-attachments/assets/0d7ad00d-cc68-408d-aefb-6ae8a9b26144" />
-<img width="1207" height="704" alt="image (20)" src="https://github.com/user-attachments/assets/b33df4ce-76f1-42c8-a750-c0dcef326235" />
-<img width="1098" height="780" alt="image (21)" src="https://github.com/user-attachments/assets/fcc94065-63e3-44c9-a4e6-21da7393e8d0" />
-<img width="1425" height="536" alt="image (22)" src="https://github.com/user-attachments/assets/e53c4eff-d687-4215-ad99-7f5fa8a0575b" />
+<img width="500" height="450" alt="image (16)" src="https://github.com/user-attachments/assets/7aa1ceef-d539-45fd-8df3-913be79d3c1e" />
+<img width="500" height="450" alt="image (17)" src="https://github.com/user-attachments/assets/4f1385fe-17de-465f-9595-07088724f9a4" />
+<img width="500" height="450" alt="image (18)" src="https://github.com/user-attachments/assets/14e36fc5-45cc-49c1-a37f-d0adf04df587" />
+<img width="500" height="450" alt="image (19)" src="https://github.com/user-attachments/assets/0d7ad00d-cc68-408d-aefb-6ae8a9b26144" />
+<img width="500" height="450" alt="image (20)" src="https://github.com/user-attachments/assets/b33df4ce-76f1-42c8-a750-c0dcef326235" />
+<img width="500" height="450" alt="image (21)" src="https://github.com/user-attachments/assets/fcc94065-63e3-44c9-a4e6-21da7393e8d0" />
+<img width="500" height="450" alt="image (22)" src="https://github.com/user-attachments/assets/e53c4eff-d687-4215-ad99-7f5fa8a0575b" /><br>
 ```body {
 display: grid;
 grid-template:
@@ -851,49 +851,55 @@ grid-template:
 	"footer footer footer footer" 200px;
 }
 ```
-<img width="1775" height="986" alt="image (23)" src="https://github.com/user-attachments/assets/e3bfa3e8-6006-4ce2-8219-03ae87fbacc1" />
+<img width="1000" height="800" alt="image (23)" src="https://github.com/user-attachments/assets/e3bfa3e8-6006-4ce2-8219-03ae87fbacc1" />
 
 #### RESUMO do Alinhamento itens com justify-items e align-items
 
-<img width="1763" height="884" alt="image (24)" src="https://github.com/user-attachments/assets/c7fe1683-9494-444d-8528-0b774d510f37" />
-<img width="1799" height="883" alt="image (25)" src="https://github.com/user-attachments/assets/7f76c314-7229-47cf-b67a-21f918fb99a5" />
+<img width="1000" height="800" alt="image (24)" src="https://github.com/user-attachments/assets/c7fe1683-9494-444d-8528-0b774d510f37" />
+<img width="1000" height="800" alt="image (25)" src="https://github.com/user-attachments/assets/7f76c314-7229-47cf-b67a-21f918fb99a5" />
 
 #### Alinhando os itens da linha e coluna com place-items
 
 ##### place-items
 
 É uma forma de alinhar resumidamente  justify-items e align-items usando START, END CENTER, STRETCH <br>
-<img width="1782" height="994" alt="image (26)" src="https://github.com/user-attachments/assets/255bab3c-9b73-4c9f-ac5e-28029b93e19b" />
+<img width="1000" height="800" alt="image (26)" src="https://github.com/user-attachments/assets/255bab3c-9b73-4c9f-ac5e-28029b93e19b" />
 
 #### Alinhando o conteúdo do Grid com justify-content e align-content
 Alinha conteúdos e não itens de um container
 
 ##### justify-content alinha colunas
 
-<img width="1055" height="609" alt="image (27)" src="https://github.com/user-attachments/assets/01ce49a7-7081-404c-b40e-0b8cbbd09537" />
+<img width="1000" height="500" alt="image (27)" src="https://github.com/user-attachments/assets/01ce49a7-7081-404c-b40e-0b8cbbd09537" />
 
 ##### aling-content alinha rows
 
-<img width="1126" height="622" alt="image (28)" src="https://github.com/user-attachments/assets/e8c85906-5a2f-4202-89e9-13373c90503f" />
+<img width="1000" height="500" alt="image (28)" src="https://github.com/user-attachments/assets/e8c85906-5a2f-4202-89e9-13373c90503f" />
 
 ##### RESUMO do alinhamento do conteúdo do Grid horizontalmente e verticalmente com place-content
 
 ``` place-items: center;
 place-content: space-evenly space-between
 ``` 
-<img width="1864" height="819" alt="image (29)" src="https://github.com/user-attachments/assets/5e52ada4-6105-4a73-a98f-eabb7c458bac" />
+<img width="1000" height="700" alt="image (29)" src="https://github.com/user-attachments/assets/5e52ada4-6105-4a73-a98f-eabb7c458bac" />
 
 ##### Alinhando itens específicos com justify-self e align-self
-<img width="1071" height="633" alt="image (30)" src="https://github.com/user-attachments/assets/44f9be23-a7a7-412f-b067-3b7718938203" />
-<img width="1102" height="623" alt="image (31)" src="https://github.com/user-attachments/assets/31e2c34e-b2fb-474b-92e3-e945d926b33f" />
+<img width="1000" height="500" alt="image (30)" src="https://github.com/user-attachments/assets/44f9be23-a7a7-412f-b067-3b7718938203" />
+<img width="1000" height="500" alt="image (31)" src="https://github.com/user-attachments/assets/31e2c34e-b2fb-474b-92e3-e945d926b33f" />
 
 ##### RESUMO do alinhamento dos itens específicos horizontalmente e vertificalmente com place-self
-<img width="1175" height="594" alt="image (32)" src="https://github.com/user-attachments/assets/32d5f2e1-1586-424c-85be-1b00354f6479" />
+<img width="1000" height="500" alt="image (32)" src="https://github.com/user-attachments/assets/32d5f2e1-1586-424c-85be-1b00354f6479" />
 
 #### RESUMO Dominando GRID LAYOUTS no CSS
-<img width="2000" height="3000" alt="bef13964-6ed2-4941-89ce-188b77e4f4f0" src="https://github.com/user-attachments/assets/6dbea13b-e94f-488f-8250-24dc67c2f253" />
+<img width="1000" height="2000" alt="bef13964-6ed2-4941-89ce-188b77e4f4f0" src="https://github.com/user-attachments/assets/6dbea13b-e94f-488f-8250-24dc67c2f253" />
 
-[(https://cssgridgarden.com/)](https://cssgridgarden.com/)
-[https://www.w3schools.com/css/css_grid.asp](https://www.w3schools.com/css/css_grid.asp)
-[https://css-tricks.com/complete-guide-css-grid-layout/](https://css-tricks.com/complete-guide-css-grid-layout/)
-[https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout)
+[(https://cssgridgarden.com/)](https://cssgridgarden.com/)<br>
+[https://www.w3schools.com/css/css_grid.asp](https://www.w3schools.com/css/css_grid.asp)<br>
+[https://css-tricks.com/complete-guide-css-grid-layout/](https://css-tricks.com/complete-guide-css-grid-layout/)<br>
+[https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout](https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout)<br>
+
+***
+
+# Modulo 3 - Refinando os Estilos CSS das Nossas Páginas
+
+## Pseudo Elementos e Pseudo Classes
