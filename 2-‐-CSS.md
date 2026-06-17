@@ -905,3 +905,247 @@ place-content: space-evenly space-between
 # Modulo 3 - Refinando os Estilos CSS das Nossas Páginas
 
 ## Pseudo Elementos e Pseudo Classes
+
+Serve para adicionar ( objeto/imagem ) chamado pseudo elemento extra utilizando somente o CSS
+
+### Pseudo-elementos
+
+#### first-letter
+Serve para modificar na primeira linha de um elemento sua primeira letra como se traduz first-letter
+<img width="1200" height="600" alt="image (16)" src="https://github.com/user-attachments/assets/e181f869-5c49-4018-af0d-4e7d821fb1f4" />
+
+#### first-line
+Serve para modificar a primeira linha de um elemento como se traduz first-line
+<img width="1200" height="600" alt="image (17)" src="https://github.com/user-attachments/assets/65ae9c9c-0fb9-42fb-85d4-f5805a0be333" />
+
+#### backdrop
+Estiliza o plano de fundo de elementos em modo de tela cheia, como dialog ou video.
+<img width="1200" height="600" alt="image (18)" src="https://github.com/user-attachments/assets/238aa26b-e03b-43b6-96ea-1404484296aa" />
+<img width="500" height="400" alt="image (19)" src="https://github.com/user-attachments/assets/9c9b8855-41da-4118-b996-b4f340db90b9" />
+<img width="500" height="400" alt="image (20)" src="https://github.com/user-attachments/assets/465fda03-6ebc-49d7-8325-7ca775b3a9de" />
+
+#### marker
+Permite estilizar os tópicos ou números de uma lista ( li ) ou então a flecha de um elemento summary
+<img width="1200" height="450" alt="image (21)" src="https://github.com/user-attachments/assets/dce6a388-7c12-4ce2-840a-66f5181810da" />
+
+#### place-holder
+Um placeholder é uma dica para ajudar no preenchimento de algum campo de formulário.
+Serve como dica e não substitue o nome do input como abaixo em NOME e SENHA.
+<img width="1200" height="600" alt="image (22)" src="https://github.com/user-attachments/assets/0cf24271-e64d-4056-b317-13c55f5d2a8a" />
+<img width="1200" height="450" alt="image (23)" src="https://github.com/user-attachments/assets/ceadb756-988d-4975-b1cf-35eea40fc5a5" />
+
+#### selection
+Permite estilizar a seleção de textos no navegador e quando passa o mouse em cima selecionando o texto.
+<img width="1200" height="500" alt="image (24)" src="https://github.com/user-attachments/assets/d9d7ade3-bc56-4149-8893-6b55c447f475" />
+
+#### file-selection-button
+Estiliza o botão escolher arquivo!
+<img width="1200" height="450" alt="image (25)" src="https://github.com/user-attachments/assets/576ab6c5-a5ec-42a9-a538-bafd5e1bff48" />
+<img width="1200" height="320" alt="image (26)" src="https://github.com/user-attachments/assets/29f6ff64-1c90-4769-80c2-6dd3396b6a99" />
+
+#### before e after
+Criar elementos de forma dinamica antes ou depois
+<img width="1867" height="579" alt="image (27)" src="https://github.com/user-attachments/assets/fd53c917-cff2-469e-9380-967789600eaa" />
+USANDO BEFORE PARA OUTROS FINS COMO SOMBREAMENTO
+overflow: hidden; para esconder rebarbas dos cantos da imagem
+
+<img width="1200" height="550" alt="image (28)" src="https://github.com/user-attachments/assets/2e3d2f04-f458-4e92-8e11-a792545754b5" />
+
+### Pseudo-classes
+#### hover
+Faz alterar as propriedades ao passar o mouse em cima do elemento
+<img width="1200" height="400" alt="image (29)" src="https://github.com/user-attachments/assets/d3ccc664-a97f-4961-b575-ee27dcfbf4b0" />
+DiCA USAR:
+cursor: pointer;
+
+#### active
+O estado ativo de um elemento é quando você esta interagindo com ele, como segurar o botão direito do mouse sobre ele e segura!
+<img width="1200" height="400" alt="image (30)" src="https://github.com/user-attachments/assets/118f7c17-224c-4b32-97a7-2fb219d44c54" />
+
+#### focus
+<img width="1200" height="500" alt="image (31)" src="https://github.com/user-attachments/assets/5d92450c-60ec-4ce3-a7fe-61faba3dc7be" />
+
+#### target
+Faz com que a pagina desce ao texto selecionado pelo id quando tem muito conteúdo e quer uma coisa rápida e pratica, podendo ate estilizar o conteúdo ao ser direcionado
+<img width="1200" height="650" alt="image (32)" src="https://github.com/user-attachments/assets/751512bf-cbc1-4ad2-be1c-b921245d4f1c" />
+
+#### enable e disabled
+<img width="1200" height="380" alt="image (33)" src="https://github.com/user-attachments/assets/119d6dfc-58cb-43da-b337-76c00e965ca4" />
+
+#### link e visited
+<img width="1200" height="450" alt="image (34)" src="https://github.com/user-attachments/assets/6928d49d-7621-4964-b8da-28b8ff1e35fa" />
+
+#### place-holder-shown
+<img width="1200" height="400" alt="image (35)" src="https://github.com/user-attachments/assets/a2ec63dd-70c5-4b98-be03-2ea9e5810d95" />
+
+#### Checked e indeterminate
+<img width="1200" height="300" alt="image (36)" src="https://github.com/user-attachments/assets/f4cd72f6-cb27-4600-978e-5b2b2b8a127a" />
+<img width="1200" height="280" alt="image (37)" src="https://github.com/user-attachments/assets/90005274-4e64-40c9-b697-4187c02c87a3" />
+<img width="1200" height="280" alt="image (38)" src="https://github.com/user-attachments/assets/c01d3094-fc41-4020-9aa6-7366fba60fe7" />
+<img width="1200" height="200" alt="image (39)" src="https://github.com/user-attachments/assets/ebef992d-40fd-492f-8a04-0aa4b2f66163" />
+
+#### valid e invalid, in-range e out-ofrange
+<img width="1200" height="800" alt="image (40)" src="https://github.com/user-attachments/assets/ff00eead-0e01-4f39-b8d7-2850062e3f3b" />
+<img width="1200" height="1000" alt="image (41)" src="https://github.com/user-attachments/assets/3de01ddd-521c-4685-95ae-0f1c7e0267f1" />
+
+#### required e optional
+<img width="1200" height="600" alt="image (42)" src="https://github.com/user-attachments/assets/f14a4abc-7cd4-4537-85d5-c491a5d6add8" />
+
+- min e max = não tem oque dizer
+- pattern=[a-z]+ = vocabulario
+
+Comando invalido abaixo mostrado com span
+ 
+```<span class=”error”> Valor inválido.</span>
+``` 
+
+<img width="450" height="600" alt="image (43)" src="https://github.com/user-attachments/assets/59b0aad8-738e-48e9-8fe8-b11ff17c3ee1" />
+<img width="1200" height="700" alt="image (44)" src="https://github.com/user-attachments/assets/65bef746-a6f1-4f31-84e5-28373f93cbff" />
+
+#### autofill
+Uma pseudoclasse como essa conseguimos perceber que um dado da tabela foi preenchida automaticamente
+<img width="1200" height="400" alt="image (45)" src="https://github.com/user-attachments/assets/707c6274-7a0b-4c37-a43c-23534469622b" />
+
+#### root
+A pasta raiz do HTML é o ROOT onde podemos alterar umas variações de valores CSS
+<img width="1200" height="350" alt="image (46)" src="https://github.com/user-attachments/assets/53df2e1b-ef4a-49f9-8c34-440f9df44b24" />
+
+#### nth-child e nth-of-type
+Se expressarmos uma tag a seguir uma ordem de tags filhos selecionamos uma variação sem depender de classes ou ids para não sobrecarregar a pagina.
+
+- **nth-child  tag (ordem)**
+
+- **nth-of-type  tag (ordem)**
+
+- **even (pares)**
+
+- **odd (impares)**
+
+<img width="1200" height="300" alt="image (16)" src="https://github.com/user-attachments/assets/0ced8cb7-276c-4433-b2de-bfcec8034aae" />
+<img width="1200" height="650" alt="image (17)" src="https://github.com/user-attachments/assets/41d64b8c-b905-464e-acc6-c22391094bc0" />
+- li : nth-child (3n+1) { }
+- em cada 1 é estilizado e dois não são posteriormente
+<img width="1200" height="400" alt="image (18)" src="https://github.com/user-attachments/assets/51c5e9a0-a602-477b-9b20-050e737f5260" />
+
+#### first-of-type e last-of-type
+
+**first-of-types**
+- Os primeiros elementos tipos de tags
+
+**last-of-types**
+- Os ultimos tipos de tags
+
+<img width="1200" height="500" alt="image (19)" src="https://github.com/user-attachments/assets/859049bc-af36-4ff9-af50-39648f692072" />
+<img width="1200" height="440" alt="image (20)" src="https://github.com/user-attachments/assets/cfcd1454-95b7-4df3-97bd-d649eb326890" />
+
+#### nth-last-child e nth-last-of-type
+
+**nth-last-child** - pega o primeiro elemento filho de baixo para cima ou seja do ultimo 
+**nth-last-of-type** - pega o primeiro tipo de baixo para cima ou seja do ultimo
+
+<img width="1200" height="520" alt="image (21)" src="https://github.com/user-attachments/assets/206c785b-7ef1-42cc-8d66-63750cf9cbb9" />
+
+#### only-child
+Aplicado apenas a um filho sendo único
+<img width="1200" height="450" alt="image (22)" src="https://github.com/user-attachments/assets/399efeb1-51c4-460f-8ad9-6c48d783f610" />
+
+#### only-of-type
+Aplica a apenas a um único de tipo de elemento entre varios outro
+<img width="1200" height="380" alt="image (23)" src="https://github.com/user-attachments/assets/1c7de1fb-42d6-4e04-8cbd-a42813df160d" />
+
+#### empty
+É aplicado para indentificar areas vazias em todo tipo de elemento
+<img width="1200" height="380" alt="image (24)" src="https://github.com/user-attachments/assets/baf4bf66-a919-4929-bd98-cddfe713a194" />
+
+#### is
+Aplicado a vários elemento de forma performatica resumindo em azul
+<img width="1200" height="500" alt="image (25)" src="https://github.com/user-attachments/assets/aa5d09a9-961a-4c9a-8903-4bd290a1388e" />
+<img width="1200" height="510" alt="image (26)" src="https://github.com/user-attachments/assets/3e0f3243-47bc-4357-858e-19ffff10a0ec" />
+
+#### where
+Where é usado em casos que não haja uma definição forte para ser estilizado como vemos mesmo sendo usado o where a forma mais forte de estilização foi vermelho e não rosa
+<img width="1200" height="220" alt="image (27)" src="https://github.com/user-attachments/assets/ccc678e1-ff64-455c-a70e-f92992aa2aca" />
+
+#### not
+Not é uma forma de estilizar somente algo especifico como class, id ou tag em areas que são dificeis de seguir um caminho
+<img width="1200" height="240" alt="image (28)" src="https://github.com/user-attachments/assets/e8cd1a4b-0ff9-4b99-8517-bb0d42625a68" />
+<img width="1200" height="350" alt="image (29)" src="https://github.com/user-attachments/assets/41fec56c-69a2-477c-a626-85d6fa39ce3d" />
+
+#### has
+Serve para estilizar e torna-lo como elemento pai mudando totalmente a forma de estrutura abaixo você usa has ou seja a que estiver com a estilização.
+<img width="1200" height="450" alt="image (31)" src="https://github.com/user-attachments/assets/f8de4a99-d27f-4d6d-9d5c-bb5e489b316a" />
+Usando a logica não estilizar o elemento que has “tenha” figuration
+<img width="1200" height="450" alt="image (32)" src="https://github.com/user-attachments/assets/08ff540a-e914-48ed-9cc5-403ee00a87be" />
+
+### Transições Animações
+
+#### Transformações 2D
+
+##### translate()
+Faz mover imagens 2D usando eixos ( x, y ) com isso dá para animar e mover objetos em tela com hover usando o mouse ou outro tipo de gatilho.
+<img width="1200" height="500" alt="image (33)" src="https://github.com/user-attachments/assets/2d12c065-7f14-4fb4-9603-278ac908cbff" />
+
+##### rotate()
+Como o nome diz rotaciona o elemento
+<img width="1200" height="500" alt="image (34)" src="https://github.com/user-attachments/assets/c8711848-9704-46e4-9624-9d3ccfcb0a19" />
+
+##### rotateX() rotateY()
+Rotaciona tanto no eixo X e Y negativamente ou positivamente
+<img width="1200" height="500" alt="image (35)" src="https://github.com/user-attachments/assets/8cc4af2f-e018-4948-8736-b6ed977fa3d5" />
+
+##### scale()
+Multiplica a imagem de altura e largura de acordo com a escala, não só multiplica como subtrai ou acrescenta etc.
+<img width="1200" height="500" alt="image (36)" src="https://github.com/user-attachments/assets/8a40ac2e-f38e-44c8-bd75-9b984a3ab19a" />
+
+##### skew()
+Causa uma torção em imagem podendo fazer um efeito de espelhamento contorcendo e inclinando podendo ser aplicado tanto no eixo X e Y quanto em ambos
+<img width="1200" height="500" alt="image (37)" src="https://github.com/user-attachments/assets/6c458db5-2525-42e2-8460-7e20084e62f9" />
+
+##### matrix()
+Envolve todas as anteriores em uma só !
+Ferramentas https://angrytools.com/
+<img width="1200" height="600" alt="image (38)" src="https://github.com/user-attachments/assets/3324b64b-54fb-49be-ae10-a506584d6e02" />
+
+#### Transformações 3D
+##### Perspectiva
+Com perpectiva aplicada você dá uma ilusão de dimensionamento sendo capaz de transformar um ambiente 2d em 3d de forma que cada elemento se interaja de acordo com seu objetivo
+<img width="1200" height="600" alt="image (39)" src="https://github.com/user-attachments/assets/49c1c215-326c-4137-9d47-0486ad255731" />
+<img width="1200" height="600" alt="image (40)" src="https://github.com/user-attachments/assets/31cb52c3-756f-40ac-96dd-ce784ec3bea5" />
+<img width="1200" height="600" alt="image (41)" src="https://github.com/user-attachments/assets/d4ff97a8-25c1-4cce-b079-d8c1e7b8ac34" />
+<img width="1200" height="600" alt="image (42)" src="https://github.com/user-attachments/assets/9a695b05-8739-4883-bc58-a747b4cd0702" />
+Com perspective-origin: center top; você vê ao centro e topo.
+<img width="1200" height="600" alt="image (43)" src="https://github.com/user-attachments/assets/556ba6e0-7532-4477-a2f7-d33553a653f1" />
+
+#### Rotacionando e movendo elementos no eixo Z
+##### transform: translatez(200px)
+Dá Zoom ao elemento no eixo Z ou seja chega mais perto.
+<img width="1200" height="600" alt="image (44)" src="https://github.com/user-attachments/assets/01defe24-32e6-4786-b20f-f6b28e63f69d" />
+<img width="1200" height="400" alt="image (45)" src="https://github.com/user-attachments/assets/71228c96-1728-45a1-880f-b980a9c58f93" />
+<img width="1200" height="600" alt="image (46)" src="https://github.com/user-attachments/assets/64d62214-34bb-4c8d-8f7d-f4e10417259b" />
+
+#### Escalando elementos de forma tridimensional
+<img width="1200" height="500" alt="image (47)" src="https://github.com/user-attachments/assets/cac9b6d4-1dc9-49e5-b148-b1404734210e" />
+
+#### transform-origin
+[https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-origin(https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-origin)]
+
+Transformação rotate com escala <br>
+<img width="700" height="250" alt="image (48)" src="https://github.com/user-attachments/assets/2e20f863-e4b1-41c2-bfa1-7665bf0e078b" />
+<img width="700" height="300" alt="image (49)" src="https://github.com/user-attachments/assets/ea03fafe-476b-4a76-9f1f-6b62a97dbbc3" />
+
+#### transform-style
+Faz com que preserve o estilo de transformação de sua forma em 3d
+<img width="1200" height="600" alt="image (50)" src="https://github.com/user-attachments/assets/ae01bcaf-84cb-4ddf-a3ad-f2bc3da2304c" />
+
+#### Matrix3d
+[https://ramlmn.github.io/visualizing-matrix3d/ (https://ramlmn.github.io/visualizing-matrix3d/)]
+Varias formas ao ser alterado em um ambiente tridimensional
+
+#### backface-visibility
+Rotação ao eixo 3d em determinado grau
+<img width="1200" height="600" alt="image (51)" src="https://github.com/user-attachments/assets/c24dc5c5-6222-45e5-bebc-e3ba1ce6ca22" />
+
+### Animações
+
+#### Transições
+transition-duration: 2.5s; dá noção de tempo a cada animação que você queira animar
