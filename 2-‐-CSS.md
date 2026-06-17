@@ -836,13 +836,15 @@ Através da propriedade grid-area, nós conseguimos definir os valores das propr
 <img width="1000" height="700" alt="image (38)" src="https://github.com/user-attachments/assets/a7698f55-f448-4fe5-a04c-ed95f8117e50" />
 
 #### Shorthand grid-template
-<img width="500" height="450" alt="image (16)" src="https://github.com/user-attachments/assets/7aa1ceef-d539-45fd-8df3-913be79d3c1e" />
-<img width="500" height="450" alt="image (17)" src="https://github.com/user-attachments/assets/4f1385fe-17de-465f-9595-07088724f9a4" />
-<img width="500" height="450" alt="image (18)" src="https://github.com/user-attachments/assets/14e36fc5-45cc-49c1-a37f-d0adf04df587" />
-<img width="500" height="450" alt="image (19)" src="https://github.com/user-attachments/assets/0d7ad00d-cc68-408d-aefb-6ae8a9b26144" />
-<img width="500" height="450" alt="image (20)" src="https://github.com/user-attachments/assets/b33df4ce-76f1-42c8-a750-c0dcef326235" />
-<img width="500" height="450" alt="image (21)" src="https://github.com/user-attachments/assets/fcc94065-63e3-44c9-a4e6-21da7393e8d0" />
-<img width="500" height="450" alt="image (22)" src="https://github.com/user-attachments/assets/e53c4eff-d687-4215-ad99-7f5fa8a0575b" /><br>
+<img width="400" height="350" alt="image (16)" src="https://github.com/user-attachments/assets/7aa1ceef-d539-45fd-8df3-913be79d3c1e" />
+<img width="400" height="350" alt="image (17)" src="https://github.com/user-attachments/assets/4f1385fe-17de-465f-9595-07088724f9a4" />
+<img width="400" height="350" alt="image (18)" src="https://github.com/user-attachments/assets/14e36fc5-45cc-49c1-a37f-d0adf04df587" />
+<img width="400" height="350" alt="image (19)" src="https://github.com/user-attachments/assets/0d7ad00d-cc68-408d-aefb-6ae8a9b26144" />
+<img width="400" height="350" alt="image (20)" src="https://github.com/user-attachments/assets/b33df4ce-76f1-42c8-a750-c0dcef326235" />
+<img width="400" height="350" alt="image (21)" src="https://github.com/user-attachments/assets/fcc94065-63e3-44c9-a4e6-21da7393e8d0" />
+<img width="400" height="350" alt="image (22)" src="https://github.com/user-attachments/assets/e53c4eff-d687-4215-ad99-7f5fa8a0575b" />
+<br>
+
 ```body {
 display: grid;
 grid-template:
