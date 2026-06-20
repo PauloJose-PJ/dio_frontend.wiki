@@ -149,31 +149,31 @@ Com o lançamento da **HTML5** a leitura se tornou mais coerente e organizada, p
 Alguns recursos que iremos aplicar e utilizar de forma certa que são muito importantes em algumas situações. A duas fomas de utilizarem **MENU** só usando **HTML:**
 
 - **selectbox** - Faz uma lista de itens, mas se for muito grande é difícil a procura
-<img width="879" height="328" alt="image (8)" src="https://github.com/user-attachments/assets/2ee4a0e0-5d57-4600-a3ee-261010cc3887" />
+<img width="600" height="250" alt="image (8)" src="https://github.com/user-attachments/assets/2ee4a0e0-5d57-4600-a3ee-261010cc3887" />
 
 - **datalist** - Em ambiente onde contenha várias opções você tem a opção de apertar uma letra e ir direto a letra do alfabeto. Todos os browser funcionara sugerindo a primeira letra e complementando, no entanto nem todos os navegadores/browsers terão os estilos iguais a opção é mudar o estilo no CSS.
-<img width="940" height="346" alt="image (9)" src="https://github.com/user-attachments/assets/d7263ad3-54ad-44e4-9c01-e19012f4ef3b" />
+<img width="600" height="300" alt="image (9)" src="https://github.com/user-attachments/assets/d7263ad3-54ad-44e4-9c01-e19012f4ef3b" />
 
 Algumas citações que devem ser detacadas como um comando feito, teremos a possibilidades para esse fim como:
 
 - **kdb -** Para input de teclado também muda a formatação
 - **code -** Para comando CSS automaticamente muda a formatação
 - **pre -** Pode agrupar varios code dentro
-<img width="1027" height="477" alt="image (10)" src="https://github.com/user-attachments/assets/bc5b2b00-aa14-43b3-8e25-181030101c6c" />
-<img width="1217" height="405" alt="image (11)" src="https://github.com/user-attachments/assets/75166252-b514-4b2a-9fd2-367abd87b1af" />
+<img width="800" height="400" alt="image (10)" src="https://github.com/user-attachments/assets/bc5b2b00-aa14-43b3-8e25-181030101c6c" />
+<img width="800" height="300" alt="image (11)" src="https://github.com/user-attachments/assets/75166252-b514-4b2a-9fd2-367abd87b1af" />
 
 Interessante é usar o **DETAILS** pois ele faz coisa que não depende do JS como uma pergunta uidando dentro de **DETAILS>SUMMARY** clicar e aparecer o conteúdo.
 
 Não tem  aquelas barras de carregamento  **CSS** e **JS ?**, esse é simples mais funcional usando **HTML. e JS:**
 - `<details>, <summary>` -
-<img width="936" height="323" alt="image (12)" src="https://github.com/user-attachments/assets/fdbaf4ca-d824-4c7c-a083-5219d6082755" />
-<img width="1050" height="125" alt="image (13)" src="https://github.com/user-attachments/assets/3a8c8b8c-97a1-4575-9f7e-6f8d2e9d5af2" />
+<img width="800" height="400" alt="image (12)" src="https://github.com/user-attachments/assets/fdbaf4ca-d824-4c7c-a083-5219d6082755" />
+<img width="700" height="150" alt="image (13)" src="https://github.com/user-attachments/assets/3a8c8b8c-97a1-4575-9f7e-6f8d2e9d5af2" />
 
 - **Progress -** Devine o progresso de uma ação como o carregamento de uma página.
 - **Meter -** É um medidor como medir o armazenamento de uma SSD, podendo de animação entre no começo azul, amarelo metade e cheio vermelho.
-<img width="1041" height="563" alt="image (14)" src="https://github.com/user-attachments/assets/dbd19e92-e0f0-414e-91d4-c8d7492670c0" />
+<img width="800" height="400"  alt="image (14)" src="https://github.com/user-attachments/assets/dbd19e92-e0f0-414e-91d4-c8d7492670c0" />
 Na tag **Mark** de marcação você também pode destaca uma letra com javascript e modelo de busca podemos então buscar um texto marcando o achado pelo conteúdo buscado.
-<img width="997" height="423" alt="image (15)" src="https://github.com/user-attachments/assets/bafe6141-1dd5-48fd-9bd6-1c50b30a4083" />
+<img width="800" height="400"  alt="image (15)" src="https://github.com/user-attachments/assets/bafe6141-1dd5-48fd-9bd6-1c50b30a4083" />
 
 Com a tag **CANVAS** você pode usar para fazer animação, jogos, interação com o decorrer do conteúdo uma animação a cada interação.
 
