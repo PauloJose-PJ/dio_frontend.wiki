@@ -1226,13 +1226,13 @@ body {
 <img width="984" height="427" alt="image (20)" src="https://github.com/user-attachments/assets/8edfdb01-63e1-4d6c-bbb1-d744aece0b18" /> <br>
 
 #### Iniciando com animações
-Muda conforme a intercalação de porcentagens que você menciona
-<img width="359" height="292" alt="image (21)" src="https://github.com/user-attachments/assets/1a3e531b-cae8-4de5-97f3-2529ced91173" />
-<img width="306" height="213" alt="image (22)" src="https://github.com/user-attachments/assets/c50f7368-0254-4522-b31b-7400cdbf2f8f" />
-<img width="221" height="171" alt="image (23)" src="https://github.com/user-attachments/assets/f9b08533-d999-4d64-980d-a0311fef9277" />
+Muda conforme a intercalação de porcentagens que você menciona <br>
+<img width="300" height="300" alt="image (21)" src="https://github.com/user-attachments/assets/1a3e531b-cae8-4de5-97f3-2529ced91173" />
+<img width="300" height="200" alt="image (22)" src="https://github.com/user-attachments/assets/c50f7368-0254-4522-b31b-7400cdbf2f8f" />
+<img width="300" height="150" alt="image (23)" src="https://github.com/user-attachments/assets/f9b08533-d999-4d64-980d-a0311fef9277" />
 
-<img width="483" height="556" alt="image (25)" src="https://github.com/user-attachments/assets/b9b9a260-e16a-4dcb-afd6-8c66e935b76b" />
-<img width="357" height="396" alt="image (26)" src="https://github.com/user-attachments/assets/0cdcc52c-80e2-41ed-8402-ef1752b40bc0" />
+<img width="450" height="550" alt="image (25)" src="https://github.com/user-attachments/assets/b9b9a260-e16a-4dcb-afd6-8c66e935b76b" />
+<img width="450" height="400" alt="image (26)" src="https://github.com/user-attachments/assets/0cdcc52c-80e2-41ed-8402-ef1752b40bc0" />
 
 #### Definindo atraso e número de interações de uma animação
 A alteração de atraso você menciona no estilo animation-delay:
@@ -1280,10 +1280,12 @@ animation: change-background 5s linear 2s infinite alternate
 ```
 
 #### Exemplo prático de animação 1
-<img width="234" height="98" alt="image (24)" src="https://github.com/user-attachments/assets/e5a5e8f6-3ac3-48d3-8c25-02ded24ce2dd" />
-``` 
-<button>clique aqui</button>
-``` 
+
+<img width="234" height="98" alt="image (24)" src="https://github.com/user-attachments/assets/e5a5e8f6-3ac3-48d3-8c25-02ded24ce2dd" /> <br>
+
+``` <button>clique aqui</button>
+
+ 
 ```
 body {
   margin: 0;
@@ -1333,17 +1335,17 @@ button:hover {
   40%, 100% {
     transform: rotate(0);
   }
-}
-``` 
+} ``` 
 
 #### Exemplo prático de animação 2
-<img width="125" height="55" alt="image (27)" src="https://github.com/user-attachments/assets/59d45907-0d07-44c3-a243-c8110fc3a417" />
+
+<img width="125" height="55" alt="image (20)" src="https://github.com/user-attachments/assets/e4912419-e36f-483d-b1dc-a167cf5773d0" /> <br>
+
 ```
 <span class="loader"></span>
 <span class="loader"></span>
 <span class="loader"></span>
-```
-```
+
 body {
   margin: 0;
   height: 100vh;
@@ -1380,9 +1382,9 @@ body {
 
 #### Exemplo prático de animação 3
 <img width="376" height="588" alt="image (16)" src="https://github.com/user-attachments/assets/6df2d10e-e224-4516-94d6-b6699927ff32" />
-```
+
 <img class="rocket" src="https://cdn3d.iconscout.com/3d/premium/thumb/rocket-launch-5743393-4846835.png" alt="rocket">
-```
+
 ```
 body {
   margin: 0;
@@ -1411,13 +1413,16 @@ body {
 ```
 
 #### Exemplo prático de animação 4
+
 <img width="702" height="164" alt="image (17)" src="https://github.com/user-attachments/assets/9419562a-9029-4ce8-97f2-2d45c7517f19" />
+
 ```
 <blockquote>
   <p class="gradient-word">michele ambrosio</p>
   <h1>show me the code</h1>
 </blockquote>
 ```
+
 ```
 @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
@@ -1468,7 +1473,9 @@ h1 {
 ```
 
 #### Exemplo prático de animação 5
+
 <img width="1143" height="315" alt="image (18)" src="https://github.com/user-attachments/assets/7b106d0b-9357-438e-8107-861e657c6a17" />
+
 ```
 <!DOCTYPE html>
 <html lang="en">
@@ -1488,9 +1495,8 @@ h1 {
 </body>
 
 </html>
-```
-```
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
+
+``` @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
 
 body {
   margin: 0;
@@ -1540,7 +1546,7 @@ p {
   100% {
     transform: rotateX(20deg) translateZ(0);
   }
-}
+} 
 ```
 
 ### Boas Práticas e Convenções no CSS
@@ -1553,7 +1559,6 @@ Estabelece uma prioridade para aplicação de uma regra de estilo, caso se tenha
 3. **#ID**
 4. **.Classes**
 5. **Tags**
-6. *****
 
 ##### Especificidade
 Se houverem duas regras de igual origem e importância, o seletor mais específico ganha. A ordem é:
@@ -1603,10 +1608,110 @@ Exemplos de uso:
 - **-ms-background-clip: text;**
 
 #### Organizando os Estilos CSS
-#####
 
+##### Definindo variáveis
+Customiza e organiza uma estilização grande para ser mencionada e repetida em varios lugares dando um nome a essa variavel como se fosse uma classe do JS mas em CSS <br>
 
-#####
+<img width="1235" height="577" alt="image (16)" src="https://github.com/user-attachments/assets/76ba36c1-8f2b-497c-a80d-af211d7022b1" />
 
+Também pode ser usado para configurar tema claro e escuro <br>
 
-#####
+<img width="700" height="215" alt="image (17)" src="https://github.com/user-attachments/assets/63c601e3-b711-481d-9142-48b8ee3ee4d7" />
+
+##### BEM ( Block, Element, Modifier )
+
+[https://en.bem.info/methodology/?utm_source=chatgpt.com(https://en.bem.info/methodology/?utm_source=chatgpt.com)
+
+``` 
+BEM CSS.md
+
+[B] Bloco
+[E] Elemento
+[M] Modificador
+
+*"BEM faz alusão a Programação Orientada a Objetos (POO), uma maneira de 
+ descrever a realidade no código, com uma variedade de padrões e uma
+ maneira de pensar nas entidades do programa."*
+ > - Varga Stepanova, desenvolvedora front-end do projeto
+
+- Bloco (Bloco):
+	- Entidade indepedente (bloco de construção)
+	- Elemento pai
+	- [BLOCO] (.btn)
+	
+- Elemento (Elements)
+  - Elemento filho
+  - Não independente
+  - Vinculado a um bloco
+  - [BLOCO]__[ELEMENTO] (.btn__price)
+  
+- Modificador (Modifier)
+  - Modificador um bloco ou elemento
+  - Variante para alterar a aparência
+	  - Variar uma propriedade
+	  - Atribuir um estado
+	- [BLOCO]__[ELEMENTO]--[MODIFICADOR]
+		.menu--dark
+		.btn--orange
+		.menu__link--disabled
+``` 
+
+<img width="923" height="532" alt="image (18)" src="https://github.com/user-attachments/assets/51ee4bbb-1fab-42c3-9e9c-9eb77892d011" />
+
+<img width="477" height="615" alt="image (19)" src="https://github.com/user-attachments/assets/4f9245c4-df0a-40d3-8faa-846ab2295e1d" />
+
+##### SMACSS ( Scalable and Modular Archtecture for CSS )
+```
+MACSS.md
+[S] Scalable and 
+[M] Modular
+[A] Architecture for
+[C]
+[S]
+[S]
+
+1. Base
+2. Layout
+3. Module
+4. State
+5. Theme
+``` 
+Codifica padrões que se repetem ao longo da estilização:
+[https://smacss.com/book](https://smacss.com/book)
+
+Verifique no site os tipos de exemplos que tem: <br>
+<img width="600" height="400" alt="image (20)" src="https://github.com/user-attachments/assets/5ed28b92-410b-4970-9055-4e4761e84f64" />
+
+<img width="600" height="300" alt="image (21)" src="https://github.com/user-attachments/assets/2c7918d3-3eaf-4512-b3e6-fdabe00274e1" />
+
+##### OOCSS ( Object Oriented CSS )
+
+```
+OOCSS - Object Oriented CSS
+
+- Obter os elementos usados e repetidos dentro da página como um objeto e usá-los
+quando necessário.
+
+- Estrutura: *width, height, padding, margin, position...*
+- Design: *border, color, font, background...*
+``` 
+
+<img width="800" height="500" alt="image (22)" src="https://github.com/user-attachments/assets/b6646fc7-5759-48f4-9094-294fdd306633" />
+
+**ANTES**
+
+<img width="300" height="500" alt="image (23)" src="https://github.com/user-attachments/assets/ccadde47-4aeb-477a-ab51-f948bdbfad1c" />
+
+**APLICANDO O SMACSS**
+
+<img width="400" height="500" alt="image (24)" src="https://github.com/user-attachments/assets/aa9338a4-9180-46cc-a033-184fc54efb62" />
+
+**ANTES**
+
+<img width="400" height="500" alt="image (26)" src="https://github.com/user-attachments/assets/88bc20d5-e4fe-4f17-b9d1-db4758f51677" />
+
+**APLICANDO O CSS**
+
+<img width="400" height="500" alt="image (27)" src="https://github.com/user-attachments/assets/11dbb77c-65a1-469e-9940-3f4858d378fe" />
+
+## Iniciando com seu primeiro Framework em CSS: Bootstrap
