@@ -1148,4 +1148,110 @@ Rotação ao eixo 3d em determinado grau<br>
 ### Animações
 
 #### Transições
-transition-duration: 2.5s; dá noção de tempo a cada animação que você queira animar
+transition-duration: 2.5s; dá noção de tempo a cada animação que você queira animar <br>
+<img width="346" height="225" alt="image (17)" src="https://github.com/user-attachments/assets/bcdcb789-9cf6-4490-a9e0-e5ec125d9111" />
+<img width="425" height="240" alt="image (16)" src="https://github.com/user-attachments/assets/8404e533-18ca-4d7d-968a-d45d97334388" /> <br>
+
+Animações cubic-bezier para desenhos e orientações de eixos <br>
+<img width="1298" height="524" alt="image (18)" src="https://github.com/user-attachments/assets/885542d7-703b-449e-9038-89a5eec4bb14" /> <br>
+
+ease-in-out faz animações em escala de tempo determinado por você ao gatilho como o mouse por exemplo. <br>
+<img width="1692" height="543" alt="image (19)" src="https://github.com/user-attachments/assets/d875b10e-3cec-4dbf-9330-b2f42bf8e4e0" /> <br>
+
+#### Exemplo prático - transições e pseudo-elementos
+``` 
+<ul class="list">
+  <li><label><input type="checkbox"> <span>Tomate</span></label></li>
+  <li><label><input type="checkbox"> <span>Cogumelo</span></label></li>
+  <li><label><input type="checkbox"> <span>Pães</span></label></li>
+  <li><label><input type="checkbox"> <span>Pêssego</span></label></li>
+  <li><label><input type="checkbox"> <span>Macarrão</span></label></li>
+  <li><label><input type="checkbox"> <span>Leite Condensado</span></label></li>
+  <li><label><input type="checkbox"> <span>Carne Moída</span></label></li>
+</ul>
+``` 
+```
+body {
+  margin: 0;
+  height: 100vh;
+  background: #fefefe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial;
+}
+
+.list {
+  background-color: #d53369;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 20px 20px 10px lightgray;
+}
+
+.list li {
+  list-style: none;
+  color: white;
+  font-weight: bold;
+  padding: 12px 32px;
+  transition: background 1s;
+  margin-bottom: 4px;
+}
+
+.list li:hover {
+  background-color: #b02151;
+}
+
+.list input {
+  accent-color: #daae51;
+}
+
+.list input + span {
+  transition: background 2s, color 2.5s;
+}
+
+.list li:has(input:checked) {
+  background: #f0ab1a;
+  color: #d53369;
+  border-radius: 4px;
+}
+
+.list li:has(input:checked) input {
+  accent-color: #d53369;
+}
+
+.list input:checked + span {
+  text-decoration: line-through;
+}
+``` 
+<img width="984" height="427" alt="image (20)" src="https://github.com/user-attachments/assets/8edfdb01-63e1-4d6c-bbb1-d744aece0b18" /> <br>
+
+#### Iniciando com animações
+Muda conforme a intercalação de porcentagens que você menciona
+<img width="359" height="292" alt="image (21)" src="https://github.com/user-attachments/assets/1a3e531b-cae8-4de5-97f3-2529ced91173" />
+<img width="306" height="213" alt="image (22)" src="https://github.com/user-attachments/assets/c50f7368-0254-4522-b31b-7400cdbf2f8f" />
+<img width="221" height="171" alt="image (23)" src="https://github.com/user-attachments/assets/f9b08533-d999-4d64-980d-a0311fef9277" />
+
+<img width="483" height="556" alt="image (25)" src="https://github.com/user-attachments/assets/b9b9a260-e16a-4dcb-afd6-8c66e935b76b" />
+<img width="357" height="396" alt="image (26)" src="https://github.com/user-attachments/assets/0cdcc52c-80e2-41ed-8402-ef1752b40bc0" />
+
+#### Definindo atraso e número de interações de uma animação
+A alteração de atraso você menciona no estilo animation-delay:
+* animation-delay: -5s ;
+A alteração de repetição você menciona no estilo:
+* animation-iteration-count: 3 ;
+A alteração de animação infinita é
+* animation-iteration-count: infinite ;
+
+#### Direção da reprodução e curva de velocidade de animação
+Para animação em ordem normal:
+* animation-iteration-count: infinite;
+Para animação em ordem inversa:
+* animation-iteration-count: reverse;
+Para animação em ordem alternada:
+* animation-iteration-count: alternate;
+Velocidade da animação:
+* animation-timing-function:
+**
+**
+**
+
