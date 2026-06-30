@@ -1236,22 +1236,377 @@ Muda conforme a intercalação de porcentagens que você menciona
 
 #### Definindo atraso e número de interações de uma animação
 A alteração de atraso você menciona no estilo animation-delay:
-* animation-delay: -5s ;
+- animation-delay: -5s ;
 A alteração de repetição você menciona no estilo:
-* animation-iteration-count: 3 ;
+- animation-iteration-count: 3 ;
 A alteração de animação infinita é
-* animation-iteration-count: infinite ;
+- animation-iteration-count: infinite ;
 
 #### Direção da reprodução e curva de velocidade de animação
 Para animação em ordem normal:
-* animation-iteration-count: infinite;
+- animation-iteration-count: infinite;
 Para animação em ordem inversa:
-* animation-iteration-count: reverse;
+- animation-iteration-count: reverse;
 Para animação em ordem alternada:
-* animation-iteration-count: alternate;
+- animation-iteration-count: alternate;
 Velocidade da animação:
-* animation-timing-function:
-**
-**
-**
+- animation-timing-function:
+  - ease
+  - ease-in
+  - ease-in-out
+  - ease-out
 
+#### Propriedade animation-fill-mode
+Para ficar no fim da ultima animação mais seguindo todas e parando na ultima:
+- animation-fill-mode: forwards;
+
+### Pausando a animação e shorthand animation
+Para pausar a animação na exata animação do momento dela: 
+- .box : hover { animation-play-state: paused; }
+
+O resumo da animação em um único estilo
+``` 
+.box {
+animation-name : change-background;
+animation-duration : 5s;
+animation-timing-function : linear;
+animation-delay : 2s;
+animation-iteration-cout : infinite;
+animation-direction : alternative;
+
+// Todos os resultados em um único estilo resumido
+animation: change-background 5s linear 2s infinite alternate
+}
+```
+
+#### Exemplo prático de animação 1
+<img width="234" height="98" alt="image (24)" src="https://github.com/user-attachments/assets/e5a5e8f6-3ac3-48d3-8c25-02ded24ce2dd" />
+``` 
+<button>clique aqui</button>
+``` 
+```
+body {
+  margin: 0;
+  height: 100vh;
+  background: #fefefe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #d53369 0%, #daae51 100%);
+  border: none;
+  color: white;
+  box-shadow: 8px 12px 7px lightgrey;
+  font-size: 1.5rem;
+  border-radius: 4px;
+  transition: .5s;
+  animation: wiggle 2.2s linear infinite;
+}
+
+button:hover {
+  cursor: pointer;
+  filter: brightness(1.1);
+}
+
+@keyframes wiggle {
+  0%, 10% {
+    transform: rotate(0);
+  }
+  15% {
+    transform: rotate(-15deg);
+  }
+  20% {
+    transform: rotate(10deg);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  30% {
+    transform: rotate(10deg);
+  }
+  35% {
+    transform: rotate(-10deg);
+  }
+  40%, 100% {
+    transform: rotate(0);
+  }
+}
+``` 
+
+#### Exemplo prático de animação 2
+<img width="125" height="55" alt="image (27)" src="https://github.com/user-attachments/assets/59d45907-0d07-44c3-a243-c8110fc3a417" />
+```
+<span class="loader"></span>
+<span class="loader"></span>
+<span class="loader"></span>
+```
+```
+body {
+  margin: 0;
+  height: 100vh;
+  background: #fefefe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader {
+  border: 5px solid #d53369;
+  border-radius: 50%;
+  margin: 8px;
+}
+
+.loader:nth-child(1) {
+  animation: loader .8s ease-in-out alternate infinite;
+}
+
+.loader:nth-child(2) {
+  animation: loader .8s ease-in-out alternate .3s infinite;
+}
+
+.loader:nth-child(3) {
+  animation: loader .8s ease-in-out alternate .6s infinite;
+}
+
+@keyframes loader {
+  to {
+    transform: scale(1.8);
+  }
+}
+```
+
+#### Exemplo prático de animação 3
+<img width="376" height="588" alt="image (16)" src="https://github.com/user-attachments/assets/6df2d10e-e224-4516-94d6-b6699927ff32" />
+```
+<img class="rocket" src="https://cdn3d.iconscout.com/3d/premium/thumb/rocket-launch-5743393-4846835.png" alt="rocket">
+```
+```
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(34,34,34,1) 0%, rgba(34,13,80,1) 50%, rgba(74,153,230,1) 100%);
+}
+
+.rocket {
+  animation: take-off-rocket 6s ease-in-out infinite alternate;
+}
+
+@keyframes take-off-rocket {
+  0% {
+    transform: translateY(20vh);
+  }
+  50% {
+    transform: translateY(-80vh);
+  }
+  100% {
+    transform: translateY(20vh);
+  }
+}
+```
+
+#### Exemplo prático de animação 4
+<img width="702" height="164" alt="image (17)" src="https://github.com/user-attachments/assets/9419562a-9029-4ce8-97f2-2d45c7517f19" />
+```
+<blockquote>
+  <p class="gradient-word">michele ambrosio</p>
+  <h1>show me the code</h1>
+</blockquote>
+```
+```
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(-45deg, #d53369, #daae51);
+  background-size: 400% 400%;
+  animation: gradient 5s ease infinite alternate;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0;
+  position: relative;
+  bottom: 60px;
+}
+
+.gradient-word {
+  font-family: 'Pacifico', cursive;
+  margin: 0;
+  font-size: 4.5rem;
+
+  background: linear-gradient(0deg, transparent, rgba(24, 24, 24, .4));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% { 
+    background-position: 0% 50%;
+  }
+}
+```
+
+#### Exemplo prático de animação 5
+<img width="1143" height="315" alt="image (18)" src="https://github.com/user-attachments/assets/7b106d0b-9357-438e-8107-861e657c6a17" />
+```
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <title>Trilha de CSS</title>
+</head>
+
+<body>
+  <div class="box"></div>
+  <h1>michele ambrosio</h1>
+  <p>show me the code | trilha de css</p>
+</body>
+
+</html>
+```
+```
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #222;
+  perspective: 300px;
+  font-family: 'Quicksand', cursive;
+}
+
+h1 {
+  font-size: 4rem;
+  text-align: center;
+  margin: 0;
+}
+
+p {
+  color: white;
+}
+
+.box {
+  position: absolute;
+  background: linear-gradient(90deg, #FC466B, #3F5EFB);
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  animation: example 5s infinite alternate;
+  filter: blur(100px);
+}
+
+@keyframes example {
+  0% {
+    transform: rotateY(30deg) rotate(-25deg) translateZ(100px);
+  }
+  25% {
+    transform: rotateY(-30deg) translateZ(100px);
+  }
+  50% {
+    transform: rotateX(-50deg) translateZ(-100px);
+  }
+  75% {
+    transform: rotateX(-50deg) translateZ(-100px);
+  }
+  100% {
+    transform: rotateX(20deg) translateZ(0);
+  }
+}
+```
+
+### Boas Práticas e Convenções no CSS
+#### Hierarquia e Especialidade
+
+##### Hierarquia do efeito em cascata
+Estabelece uma prioridade para aplicação de uma regra de estilo, caso se tenha mais de uma regra para um mesmo seletor CSS.
+1. **!important**
+2. **Estilo Inline**
+3. **#ID**
+4. **.Classes**
+5. **Tags**
+6. *****
+
+##### Especificidade
+Se houverem duas regras de igual origem e importância, o seletor mais específico ganha. A ordem é:
+1. **ID Selector (`#id`):** Mais específico.
+2. **Classes, pseudo-classes e atributos (`.class``:hover``[type]`):** Intermediário.
+3. **Seletores de tipo e pseudo-elementos (`h1``div``::before`):** Menos específico.
+4. ◦ **Seletor universal (`*`):** Sem peso específico.
+
+##### !important
+!important (Importância): Declarações marcadas com !important têm a maior prioridade e sobrescrevem quase todas as outras regras, independentemente da especificidade.
+
+##### Herança
+Se nenhuma regra for definida para um elemento, ele pode herdar estilos de seu elemento pai, o que tem a prioridade mais baixa.
+- inherit;
+
+#### Compatibilidade entre Navegadores
+##### Motores de Renderização
+Motores de renderização (ou rendering engines) são componentes essenciais dos navegadores web, responsáveis por interpretar códigos HTML, CSS e JavaScript, transformando-os em páginas visuais interativas. Eles processam estilos CSS para definir o layout, cores e posicionamento, criando o "box model" para desenhar o conteúdo na tela.
+
+##### Principais Motores de Renderização e Browsers:
+- **Blink**: Usado pelo Google Chrome, Opera e navegadores baseados em Chromium.
+- **WebKit**: Utilizado pelo Safari e todos os navegadores no iOS.
+- **Gecko**: O motor do Firefox.
+- **EdgeHTML**: Antigo motor do Edge, hoje o Edge usa o Blink.
+
+##### Como Funciona a Renderização com CSS:
+1. **DOM Tree**: O motor analisa o HTML e cria uma árvore do documento.
+2. **CSSDOM**: O motor analisa o CSS e cria a árvore de objetos do modelo CSS.
+3. **Render Tree**: Combina DOM e CSSOM, ignorando elementos ocultos (como display: none).
+4. **Layout (Reflow)**: Calcula a posição e o tamanho exato de cada elemento.
+5. **Pintura (Painting)**: Desenha os pixels na tela.
+
+##### Navegadores que não suportam recursos modernos
+Pesquisa quais navegadores são compativel com determinadas tecnologias
+[https://caniuse.com](https://caniuse.com/)
+<img width="1698" height="820" alt="image (19)" src="https://github.com/user-attachments/assets/fe87ab9b-5e67-4d41-b19d-eb5c476f0c6a" />
+
+##### Prefixos no CSS “alguns navegadores precisam usar”
+Exemplos de prefixos:
+- **-moz-:Firefox**
+- **-webkit-: Chrome/Edge/Opera/Safari**
+- **-ms-: IE (versões antigas)**
+- **-o-: Opera (versões antigas)**
+
+Exemplos de uso:
+- **-webkit-background-clip: text;**
+- **-ms-background-clip: text;**
+
+#### Organizando os Estilos CSS
+#####
+
+
+#####
+
+
+#####
