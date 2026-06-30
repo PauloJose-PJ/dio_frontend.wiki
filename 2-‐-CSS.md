@@ -1715,3 +1715,15 @@ quando necessário.
 <img width="400" height="500" alt="image (27)" src="https://github.com/user-attachments/assets/11dbb77c-65a1-469e-9940-3f4858d378fe" />
 
 ## Iniciando com seu primeiro Framework em CSS: Bootstrap
+
+### Framework CSS
+
+#### Oque é um Framework
+É um código já pronto que vai permitir a implementação de funcionalidades mais especificas e repetitivas, agilizando assim os processos de desenvolvimento de software, sites ou aplicativos. Pode ser criado pela própria equipe, comunidades ou empresas como Facebook, Twiter ou Microsoft.
+
+#### Frameworks CSS
+Basicamente é para agilizar a produção de forma simples eficiente e confiável, fazendo organização de layout, uso de componentes personalizados e responsividades. Para isso você deve analisar qual o melhor frameworks que encaixa melhor no proposito de cada aplicativo desenvolvido:
+- Tailwind - [https://tailwindcss.com/](https://tailwindcss.com/)
+- Materializer - [https://materializecss.com/](https://materializecss.com/)
+- Bulma - [https://bulma.io/](https://bulma.io/)
+- Bootstrap - [https://getbootstrap.com/](https://getbootstrap.com/)
